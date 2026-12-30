@@ -1,0 +1,24 @@
+{
+  "name": "小小发现家",
+  "short_name": "小小发现家",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dbf5f6",
+  "theme_color": "#dbf5f6",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/family-learning-pwa/"
+}

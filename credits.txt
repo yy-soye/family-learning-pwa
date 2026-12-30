@@ -1,0 +1,49 @@
+照片来自 Wikimedia Commons。已缩放、转 WebP，部分裁切。改编照片沿用各自许可，署名与原图如下。
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+BY2 https://creativecommons.org/licenses/by/2.0/
+SA3 https://creativecommons.org/licenses/by-sa/3.0/
+SA4 https://creativecommons.org/licenses/by-sa/4.0/
+PD 作者声明全球公有领域。
+
+apple.webp | Abhijit Tembhekar | BY2
+https://commons.wikimedia.org/wiki/File:Red_Apple.jpg
+pear.webp | Fructibus | CC0
+https://commons.wikimedia.org/wiki/File:Rocha_Pear_2017_A1.jpg
+banana.webp | Evan-Amos | SA3
+https://commons.wikimedia.org/wiki/File:Banana-Single.jpg
+orange.webp | freestock.ca | SA3
+https://commons.wikimedia.org/wiki/File:Orange_Fruit_Close-up.jpg
+fire.webp | Uris | PD
+https://commons.wikimedia.org/wiki/File:NYFD.jpg
+bus.webp | Raysonho @ Open Grid Scheduler / Grid Engine | CC0
+https://commons.wikimedia.org/wiki/File:YellowSchoolBus.jpg
+police.webp | Daniel Case | SA3
+https://commons.wikimedia.org/wiki/File:Side_view_of_parked_Polizia_di_Stato_car_in_Esino_Lario.jpg
+dig.webp | Marius Vassnes | SA4
+https://commons.wikimedia.org/wiki/File:Volvo_EC240Blc_excavator.jpg
+dozer.webp | Marcusthomas | PD
+https://commons.wikimedia.org/wiki/File:Cat_924G_in_use.jpg
+mixer.webp | Paul Lowry | BY2
+https://commons.wikimedia.org/wiki/File:Concrete_Transport_Truck.jpg
+dump.webp | Elise240SX | SA4
+https://commons.wikimedia.org/wiki/File:1980_Mack_RD_Dump_Truck_in_Yellow%2C_Front_Right%2C_10-16-2022.jpg
+dog.webp | Karen Arnold | CC0
+https://commons.wikimedia.org/wiki/File:Golden-retriever-dog.jpg
+cat.webp | Keagiles | SA3
+https://commons.wikimedia.org/wiki/File:Orange-tabby-cat.jpg
+rabbit.webp | Andy Brunner | CC0
+https://commons.wikimedia.org/wiki/File:White_rabbit_on_grass_(Unsplash).jpg
+panda.webp | Manyman | SA3
+https://commons.wikimedia.org/wiki/File:Giant_Panda_eating_Bamboo.JPG
+basket.webp | IGANZE | CC0
+https://commons.wikimedia.org/wiki/File:Apples_in_the_basket.jpg
+hand.webp | Tn.kuvat | CC0
+https://commons.wikimedia.org/wiki/File:Heal_thy_life.jpg
+taxi.webp | Tdorante10 | SA4
+https://commons.wikimedia.org/wiki/File:Pre-facelift_Ford_Transit_Connect_New_York_City_yellow_taxicab.jpg
+
+插画为本项目原创 SVG。语音由 MyShell.ai MeloTTS 中英模型本机合成，模型随附 MIT 许可见 MeloTTS.txt。
+https://github.com/myshell-ai/MeloTTS
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
+https://huggingface.co/myshell-ai/MeloTTS-Chinese
+全部 94 个 MP3 均为本项目原创短句与单词的离线合成语音，未导出系统语音。手持苹果与入篮示范使用 hand.webp 和 basket.webp。所有插画和应用图标由项目自行绘制。字体由设备提供，未附带字体及第三方播放器。
