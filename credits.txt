@@ -50,3 +50,224 @@ https://www.apache.org/licenses/LICENSE-2.0
 全部 94 个 MP3 均为本项目原创短句与单词的离线合成语音，未导出系统语音。手持苹果与入篮示范使用 hand.webp 和 basket.webp。应用图标由项目自行绘制。字体由设备提供，未附带字体及第三方播放器。
 绘本场景、课程封面与故事插画使用本项目生成的原创插画，未使用参考应用的截图或角色。
 引导音频由本项目用 Hexgrad Kokoro-82M-v1.1-zh 离线合成。央视节目仅提供信息和官方网页外链，页面配图为本项目原创示意，未分发央视节目及海报。
+
+
+小小发现家 · 实拍图鉴
+以下图片来自 Wikimedia Commons。保留原图构图，调整分辨率、转为 WebP、去除元数据。各图片按所列原许可分别提供，署名、原始文件页与许可链接逐项列出。CC BY-SA 图片的转换版本继续采用所列相同许可。
+
+photos/snapelephant.webp | 178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapgiraffe.webp | Giraffe Ithala KZN South Africa Luca Galuzzi 2004.JPG | Luca Galuzzi ( Lucag ) | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Giraffe_Ithala_KZN_South_Africa_Luca_Galuzzi_2004.JPG
+https://creativecommons.org/licenses/by-sa/2.5
+
+photos/snapzebra.webp | Equus quagga burchellii - Etosha, 2014.jpg | Yathin S Krishnappa | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snaplion.webp | 020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapmonkey.webp | Japanese Snow Monkey (Macaque) Mother Grooms Her Young.jpg | Rocktendo & Adam Gman | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Japanese_Snow_Monkey_(Macaque)_Mother_Grooms_Her_Young.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapfox.webp | Portrait of a red fox in Rautas fjällurskog (4×3).jpg | ClaudiaTen | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapcow.webp | Cow female black white.jpg | Keith Weller/USDA | Public domain
+https://commons.wikimedia.org/wiki/File:Cow_female_black_white.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+photos/snaphorse.webp | Nokota Horses cropped.jpg | Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk ) | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+photos/snapgoat.webp | Hausziege 04.jpg | Kuebi = Armin Kübelbeck | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snappig.webp | Contre-jour photograph of a standing piglet at sunset with colorful sky in Don Det Laos.jpg | Basile Morin | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Contre-jour_photograph_of_a_standing_piglet_at_sunset_with_colorful_sky_in_Don_Det_Laos.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapduck.webp | Male mallard duck 2.jpg | Acarpentier | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Male_mallard_duck_2.jpg
+https://creativecommons.org/licenses/by/3.0
+
+photos/snaprooster.webp | Red jungle fowl.png | Subramanya C K | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Red_jungle_fowl.png
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snappenguin.webp | Manchot royal - King Penguin.jpg | Samuel Blanc | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Manchot_royal_-_King_Penguin.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snapswan.webp | CygneVaires.jpg | Sanchezn | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:CygneVaires.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snapflamingo.webp | American Flamingo JG.jpg | JeffreyGammon | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:American_Flamingo_JG.jpg
+https://creativecommons.org/licenses/by/4.0
+
+photos/snapowl.webp | Eagle Owl IMG 9203.JPG | Brocken Inaglory | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Eagle_Owl_IMG_9203.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+photos/snapparrot.webp | Scarlet macaw (Ara macao cyanopterus) Copan.jpg | Charles J. Sharp | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snappeacock.webp | Peacock Plumage.jpg | Jatin Sindhu | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Peacock_Plumage.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapbutterfly.webp | Monarch butterfly (70387).jpg | Rhododendrites | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Monarch_butterfly_(70387).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapbee.webp | Apis mellifera Western honey bee.jpg | Andreas Trepte | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+photos/snapdragonfly.webp | Red grasshawk (Neurothemis fluctuans) male Phuket 2.jpg | Charles J. Sharp | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Red_grasshawk_(Neurothemis_fluctuans)_male_Phuket_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapladybug.webp | 7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg | Photographer: Dominik Stodulski Graphic Processing: User:MathKnight | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snapant.webp | Red Ant - March 2025.jpg | Samantha Henneke from Seagrove, North Carolina, USA | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg
+https://creativecommons.org/licenses/by/2.0
+
+photos/snapgrasshopper.webp | American Bird Grasshopper.jpg | http://www.birdphotos.com | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:American_Bird_Grasshopper.jpg
+https://creativecommons.org/licenses/by/3.0
+
+photos/snapturtle.webp | Green sea turtle (Chelonia mydas) Moorea.jpg | Charles J. Sharp | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapjelly.webp | Jelly cc11.jpg | Dan90266 | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+photos/snapdolphin.webp | 010 Atlantic bottlenose dolphin jumping at Pelican point Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapcrab.webp | Christmas Island Red Crab.jpg | ChrisBrayPhotography | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Christmas_Island_Red_Crab.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapstarfish.webp | Starfish underwater free photo Creative Commons Attribution - Mediterranean red sea star starfish species in Valencia Aquarium.jpg | Marek Ślusarczyk ( Tupungato ) Photo portfolio | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Starfish_underwater_free_photo_Creative_Commons_Attribution_-_Mediterranean_red_sea_star_starfish_species_in_Valencia_Aquarium.jpg
+https://creativecommons.org/licenses/by/3.0
+
+photos/snapoctopus.webp | Octopus2.jpg | albert kok | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Octopus2.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snapcarrot.webp | Vegetable-Carrot-Bundle-wStalks.jpg | Evan-Amos | Public domain
+https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+photos/snaptomato.webp | Tomato je.jpg | Softeis | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Tomato_je.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+photos/snapcucumber.webp | ARS cucumber.jpg | Stephen Ausmus, USDA ARS | Public domain
+https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+photos/snappotato.webp | Patates.jpg | Scott Bauer, USDA ARS | Public domain
+https://commons.wikimedia.org/wiki/File:Patates.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+photos/snapbroccoli.webp | Basket of broccoli in Singapore market.jpg | David | Public domain
+https://commons.wikimedia.org/wiki/File:Basket_of_broccoli_in_Singapore_market.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+photos/snappumpkin.webp | FrenchMarketPumpkinsB.jpg | Infrogmation of New Orleans | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+photos/snapgrapes.webp | Grapes, Rostov-on-Don, Russia.jpg | Vyacheslav Argenberg | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg
+https://creativecommons.org/licenses/by/4.0
+
+photos/snappineapple.webp | Pineapple1.JPG | MANOJTV at English Wikipedia | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Pineapple1.JPG
+http://creativecommons.org/licenses/by-sa/3.0/
+
+photos/snapmelon.webp | Liat Portal for Foodie Disorder - Watermelon slices.jpg | HaJunkiyada | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Watermelon_slices.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snapstrawberry.webp | Garden strawberry (Fragaria × ananassa) single2.jpg | Ivar Leidus | CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+photos/snaplemon.webp | Lemon.jpg | André Karwath aka Aka | CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Lemon.jpg
+https://creativecommons.org/licenses/by-sa/2.5
+
+photos/snappeach.webp | Autumn Red peaches.jpg | Jack Dykinga, USDA | Public domain
+https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg
+https://creativecommons.org/publicdomain/mark/1.0/
+
+photos/snaptrain.webp | Jakarta-Bandung High Speed Train 1.png | China News Service | CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Jakarta-Bandung_High_Speed_Train_1.png
+https://creativecommons.org/licenses/by/3.0
+
+photos/snapbike.webp | Left side of Flying Pigeon.jpg | 齐健 from Peking, People's Republic of China | CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg
+https://creativecommons.org/licenses/by/2.0
+
+photos/snapboat.webp | Moonbeam - Brest 2008-10.jpg | Ludovic Péron | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Moonbeam_-_Brest_2008-10.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+photos/snapplane.webp | United A320 N405UA at BOS (33787222465).jpg | G B_NZ | CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_(33787222465).jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+photos/snapheli.webp | VH-SUF Taking Off.jpg | Fly45yt | CC BY 4.0
+https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg
+https://creativecommons.org/licenses/by/4.0
+
+photos/snapballoon.webp | 2006 Ojiya balloon festival 011.jpg | Kropsoq | CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+团团小镇的地图和游戏背景由本项目使用 OpenAI 图像生成工具创作。小镇与图鉴的中英文语音由本项目使用 Hexgrad Kokoro-82M-v1.1-zh 在本地合成。
+积木游戏采用 Matter.js 0.20.0，随附授权如下。
+
+The MIT License (MIT)
+
+Copyright (c) Liam Brummitt and contributors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
