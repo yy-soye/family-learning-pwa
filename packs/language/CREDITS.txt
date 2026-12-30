@@ -1,0 +1,84 @@
+小小发现家 · 语言活动素材说明
+A　小小发现家项目原创矢量图，按本活动脚本从基本几何图形绘制。无第三方底图、字体、角色或图标文件。可随本项目发布。
+B　小小发现家项目自写提示及通用词语，由本机 MyShell.ai MeloTTS 中英模型合成口语，转单声道 MP3。随本项目发布，保留本说明与 MeloTTS.txt。
+C　同 B，底本为下列公有领域唐诗，按简体分句、加标点，自行注音，无第三方录音、曲调、译文、现代评注。
+D　同 B，截取合成音节 mao，使用 Praat 重设基频为平、升或降的教学示范。
+配套代码内的声调线、喇叭图标与插图同 A。家长引导语、互动说明及短故事为本项目撰写，可随项目发布。
+
+唐 · 骆宾王《咏鹅》
+https://zh.wikisource.org/zh-hans/詠鵝
+唐 · 孟浩然《春晓》
+https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/resources/secondary-edu/pth/solving%20pronunciation%20problems.pdf#page=71
+https://class.a1.ar/chinese/post/m1-12
+
+MyShell.ai MeloTTS（MIT，完整声明见随附 MeloTTS.txt）
+https://github.com/myshell-ai/MeloTTS
+https://huggingface.co/myshell-ai/MeloTTS-Chinese
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
+仅分发生成的口语和自制插图，不分发模型、系统语音或合成工具。
+
+A  art/apple.svg
+A  art/bee.svg
+A  art/bird.svg
+A  art/bun.svg
+A  art/carry.svg
+A  art/cat.svg
+A  art/dawn.svg
+A  art/feet.svg
+A  art/float.svg
+A  art/fly.svg
+A  art/fur.svg
+A  art/geese.svg
+A  art/hat.svg
+A  art/jump.svg
+A  art/petals.svg
+A  art/pick.svg
+A  art/put.svg
+A  art/rain.svg
+A  art/sing.svg
+A  art/sleep.svg
+A  art/sun.svg
+A  art/tree.svg
+B  audio/bee.mp3  Bee, bee.
+B  audio/beeTree.mp3  Bee, tree.
+C  audio/bird.mp3  处处闻啼鸟。
+B  audio/birdHint.mp3  找找枝头的小鸟。
+B  audio/bun.mp3  A bun.
+B  audio/carry.mp3  小猫抱着苹果。
+B  audio/cat.mp3  A cat.
+B  audio/catHat.mp3  Cat, hat.
+C  audio/dawn.mp3  春眠不觉晓，
+B  audio/dawnHint.mp3  找找升起的太阳。
+C  audio/feet.mp3  红掌拨清波。
+B  audio/feetHint.mp3  找找拨水的红脚掌。
+C  audio/float.mp3  白毛浮绿水，
+B  audio/floatHint.mp3  找找水上的白鹅。
+B  audio/fly.mp3  Fly like a bird.
+C  audio/geese.mp3  鹅，鹅，鹅，
+B  audio/geeseHint.mp3  白鹅在哪里？
+B  audio/gooseMove.mp3  伸出小手，学白鹅，轻轻拨水。
+B  audio/hat.mp3  A hat.
+B  audio/jump.mp3  Jump like a frog.
+D  audio/mao1.mp3  猫 māo
+D  audio/mao2.mp3  毛 máo
+D  audio/mao4.mp3  帽 mào
+B  audio/measureApple.mp3  一个。
+B  audio/measureCat.mp3  一只。
+B  audio/measureTree.mp3  一棵。
+B  audio/oneApple.mp3  一个苹果。
+B  audio/oneCat.mp3  一只猫。
+B  audio/oneTree.mp3  一棵树。
+C  audio/petals.mp3  花落知多少。
+B  audio/petalsHint.mp3  找找飘落的花瓣。
+B  audio/pick.mp3  小猫看见了苹果。
+B  audio/put.mp3  小猫把苹果放进篮子。
+C  audio/rain.mp3  夜来风雨声，
+B  audio/rainHint.mp3  哪里在下雨？
+B  audio/rhyme.mp3  哪个词，尾音像？
+C  audio/sing.mp3  曲项向天歌。
+B  audio/singHint.mp3  找找唱歌的白鹅。
+B  audio/sleep.mp3  Sleep like a cat.
+B  audio/springMove.mp3  张开小手，学花瓣，慢慢飘。
+B  audio/sun.mp3  A sun.
+B  audio/sunBun.mp3  Sun, bun.
+B  audio/tree.mp3  Tree, tree.

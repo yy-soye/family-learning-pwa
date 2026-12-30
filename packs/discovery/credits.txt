@@ -1,0 +1,53 @@
+小小发现家 · 发现乐园
+本项目为本包原创绘制以下 SVG，无第三方图片、品牌、车牌、节目画面或字体文件。均可随项目发布和改编。
+apple.svg 苹果、pear.svg 梨、rabbit.svg 兔子、panda.svg 熊猫、bamboo.svg 竹子、hug.svg 抱竹子的熊猫（复用本包熊猫与竹子造型）
+bus.svg 校车、dig.svg 挖掘机、fire.svg 消防车、water.svg 水滴、soil.svg 泥土与嫩芽、school.svg 学校
+wood.svg 松木块、rock.svg 花岗岩。剪影与局部图由这些原图实时生成。
+所有音频均为本项目原创词句，使用 MyShell.ai MeloTTS 中文及英文模型在本机合成并调整响度，部分数词调速，可随项目发布，请一并保留 MeloTTS.txt 的 MIT 声明。无系统语音导出。
+模型 https://huggingface.co/myshell-ai/MeloTTS-Chinese
+转换版 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
+央视节目名仅作为家长检索提示，相关权利归原权利人。无节目资源、跳转或合作关系。
+音频清单（每行两项分别为中文与英文）
+audio/apple0.mp3 苹果 | audio/apple1.mp3 apple
+audio/pear0.mp3 梨 | audio/pear1.mp3 pear
+audio/panda0.mp3 大熊猫 | audio/panda1.mp3 panda
+audio/rabbit0.mp3 兔子 | audio/rabbit1.mp3 rabbit
+audio/fire0.mp3 消防车 | audio/fire1.mp3 fire truck
+audio/dig0.mp3 挖掘机 | audio/dig1.mp3 excavator
+audio/bus0.mp3 校车 | audio/bus1.mp3 school bus
+audio/bamboo0.mp3 竹子 | audio/bamboo1.mp3 bamboo
+audio/wood0.mp3 松木块 | audio/wood1.mp3 pine block
+audio/rock0.mp3 花岗岩 | audio/rock1.mp3 granite
+audio/up0.mp3 浮起来 | audio/up1.mp3 Float
+audio/down0.mp3 沉下去 | audio/down1.mp3 Sink
+audio/fireQ0.mp3 谁能喷水灭火？ | audio/fireQ1.mp3 Which truck puts out fires?
+audio/digQ0.mp3 谁能挖泥土？ | audio/digQ1.mp3 Which one digs up dirt?
+audio/busQ0.mp3 谁来接小朋友上学？ | audio/busQ1.mp3 Which one takes children to school?
+audio/peek0.mp3 露出一点点，猜猜是谁？ | audio/peek1.mp3 Can you guess from just a little peek?
+audio/count0.mp3 点一个，数一个。 | audio/count1.mp3 Tap and count each apple.
+audio/take10.mp3 摘一个梨。 | audio/take11.mp3 Pick one pear.
+audio/take20.mp3 摘两个梨。 | audio/take21.mp3 Pick two pears.
+audio/take30.mp3 摘三个梨。 | audio/take31.mp3 Pick three pears.
+audio/take40.mp3 摘四个梨。 | audio/take41.mp3 Pick four pears.
+audio/take50.mp3 摘五个梨。 | audio/take51.mp3 Pick five pears.
+audio/n10.mp3 一 | audio/n11.mp3 One
+audio/n20.mp3 二 | audio/n21.mp3 Two
+audio/n30.mp3 三 | audio/n31.mp3 Three
+audio/n40.mp3 四 | audio/n41.mp3 Four
+audio/n50.mp3 五 | audio/n51.mp3 Five
+audio/woodQ0.mp3 猜猜，松木块会浮还是沉？ | audio/woodQ1.mp3 Will the pine block float or sink?
+audio/rockQ0.mp3 猜猜，花岗岩会浮还是沉？ | audio/rockQ1.mp3 Will the granite float or sink?
+audio/woodA0.mp3 这块干松木浮在水面。 | audio/woodA1.mp3 This dry pine block floats.
+audio/rockA0.mp3 这块花岗岩沉到水底。 | audio/rockA1.mp3 This piece of granite sinks.
+audio/test0.mp3 放进水里看看吧。 | audio/test1.mp3 Put it in the water.
+audio/check0.mp3 刚才，谁浮在水面？ | audio/check1.mp3 Which one floated?
+audio/before0.mp3 猜猜，大熊猫平时最常吃什么？ | audio/before1.mp3 What do pandas usually eat?
+audio/look0.mp3 看，大熊猫抱着竹子。 | audio/look1.mp3 Look! The panda is holding bamboo.
+audio/after0.mp3 图里的大熊猫抱着什么？ | audio/after1.mp3 What was the panda holding?
+audio/shadow0.mp3 谁的影子？ | audio/shadow1.mp3 Whose shadow is this?
+audio/odd0.mp3 找出不一样的那一个。 | audio/odd1.mp3 Find the one that is different.
+audio/again0.mp3 再看一看，慢慢来。 | audio/again1.mp3 Take another look.
+audio/yes0.mp3 找到了！ | audio/yes1.mp3 You found it!
+audio/less0.mp3 多啦，点篮里的梨，放回去吧。 | audio/less1.mp3 Too many. Tap a pear in the basket to put it back.
+audio/more0.mp3 还差一点哦。 | audio/more1.mp3 Pick a little more.
+audio/done0.mp3 完成啦，击个掌吧！ | audio/done1.mp3 All done! High five!

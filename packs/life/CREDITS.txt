@@ -1,0 +1,66 @@
+小小发现家 · 生活成长包
+
+下列各组中每个 SVG 均为本项目用几何图形和路径原创绘制，作者为小小发现家项目（Codex 辅助），无外部底图或改编素材。可随本项目发布，无额外第三方图像许可。按钮内联线条图标、色卡与画布亦同。
+tidy.svg 收纳场景，ball.svg 球，book.svg 书，block.svg 积木，box.svg 玩具盒
+feel.svg 倒下的积木与小熊，sad.svg 难过，mad.svg 生气，glad.svg 开心
+road.svg 斑马线路边，stop.svg 停，pair.svg 大小熊牵手，look.svg 观察
+beat.svg 两面鼓，low.svg 空心低鼓，high.svg 圆点高鼓
+paint.svg 彩虹笔触，pen.svg 画笔
+move.svg 企鹅亲子，bird0.svg 收翅，bird65.svg 展翅，bird125.svg 抬翅
+鼓声由项目原创 Web Audio 振荡器与音量包络实时合成，无采样、歌曲或旋律。
+
+clips 中每行文件均为项目自写短句，由本机 MyShell.ai MeloTTS 中英单说话人模型合成。0 是中文，1 是英文。按主项目流程使用 sherpa-onnx-node 2.0.4，sid 0，语速 0.87，ffmpeg 响度归一化后输出 24 kHz MP3。无录音、系统语音再分发或远程合成。随项目发布时保留本说明及 MeloTTS.txt（MyShell.ai，MIT，与所用模型所附 LICENSE 一致）。不发布模型和工具。
+https://huggingface.co/myshell-ai/MeloTTS-Chinese
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
+ball0.mp3 先把球放进盒子
+ball1.mp3 Put the ball in first
+book0.mp3 再收好小书
+book1.mp3 Put the book away
+block0.mp3 最后收好积木
+block1.mp3 Put the block away last
+tidyEnd0.mp3 都回家啦
+tidyEnd1.mp3 All tucked away
+mood0.mp3 积木倒了，小熊什么心情
+mood1.mp3 The tower fell. How might Bear feel
+sad0.mp3 难过也可以，想怎么做
+sad1.mp3 Feeling sad is okay. What would help
+mad0.mp3 生气也可以，想怎么做
+mad1.mp3 Feeling angry is okay. What would help
+glad0.mp3 开心也可以，想怎么做
+glad1.mp3 Feeling happy is okay. What would you like
+rest0.mp3 小熊想歇一歇
+rest1.mp3 Bear wants a little rest
+build0.mp3 小熊想再搭一次
+build1.mp3 Bear wants to build again
+talk0.mp3 跟大人说说你的心情吧
+talk1.mp3 Tell a grown-up how you feel
+stop0.mp3 路边先停下
+stop1.mp3 Stop before the curb
+pair0.mp3 牵紧大人的手
+pair1.mp3 Hold your grown-up’s hand
+look0.mp3 牵着手，一起看两边
+look1.mp3 Hold hands and look both ways
+roadEnd0.mp3 一直牵着大人的手
+roadEnd1.mp3 Keep holding hands
+beat0.mp3 跟着颜色敲小鼓
+beat1.mp3 Match the drums in order
+beatEnd0.mp3 一起来拍拍手
+beatEnd1.mp3 Clap it together
+paint0.mp3 选个颜色，画一画
+paint1.mp3 Choose a color and draw
+paintEnd0.mp3 给画起个名字吧
+paintEnd1.mp3 Give your drawing a name
+bird00.mp3 和大人一起坐稳
+bird01.mp3 Sit safely with a grown-up
+bird650.mp3 小翅膀轻轻打开
+bird651.mp3 Gently open your wings
+bird1250.mp3 小翅膀轻轻抬高
+bird1251.mp3 Gently lift your wings
+fold0.mp3 小翅膀收回来
+fold1.mp3 Fold your wings
+moveEnd0.mp3 小企鹅休息啦
+moveEnd1.mp3 Time to rest
+together0.mp3 和大人一起玩
+together1.mp3 Play with a grown-up
+thanks0.mp3 谢谢你一起玩
+thanks1.mp3 Thanks for playing
