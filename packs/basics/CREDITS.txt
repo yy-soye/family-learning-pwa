@@ -1,0 +1,763 @@
+小小发现家 · 基础启蒙音频
+使用 Hexgrad Kokoro-82M-v1.1-zh（Apache-2.0）在本机合成。普通话 zf_002，美式英语 af_maple。数字、字母名、汉字和例词均为项目自行编排的教学口语，未使用第三方录音或系统语音。
+字母名采用美式读法，A 读 /eɪ/，Z 读 /ziː/。汉字先读本字再读例词，用 Praat 调整单字教学声调。音频为 24 kHz 单声道 MP3，只分发合成语音，不含模型或工具。
+https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2
+https://www.apache.org/licenses/LICENSE-2.0
+
+audio/n1-zh.mp3 zh 一
+audio/n2-zh.mp3 zh 二
+audio/n3-zh.mp3 zh 三
+audio/n4-zh.mp3 zh 四
+audio/n5-zh.mp3 zh 五
+audio/n6-zh.mp3 zh 六
+audio/n7-zh.mp3 zh 七
+audio/n8-zh.mp3 zh 八
+audio/n9-zh.mp3 zh 九
+audio/n10-zh.mp3 zh 十
+audio/n11-zh.mp3 zh 十一
+audio/n12-zh.mp3 zh 十二
+audio/n13-zh.mp3 zh 十三
+audio/n14-zh.mp3 zh 十四
+audio/n15-zh.mp3 zh 十五
+audio/n16-zh.mp3 zh 十六
+audio/n17-zh.mp3 zh 十七
+audio/n18-zh.mp3 zh 十八
+audio/n19-zh.mp3 zh 十九
+audio/n20-zh.mp3 zh 二十
+audio/n21-zh.mp3 zh 二十一
+audio/n22-zh.mp3 zh 二十二
+audio/n23-zh.mp3 zh 二十三
+audio/n24-zh.mp3 zh 二十四
+audio/n25-zh.mp3 zh 二十五
+audio/n26-zh.mp3 zh 二十六
+audio/n27-zh.mp3 zh 二十七
+audio/n28-zh.mp3 zh 二十八
+audio/n29-zh.mp3 zh 二十九
+audio/n30-zh.mp3 zh 三十
+audio/n31-zh.mp3 zh 三十一
+audio/n32-zh.mp3 zh 三十二
+audio/n33-zh.mp3 zh 三十三
+audio/n34-zh.mp3 zh 三十四
+audio/n35-zh.mp3 zh 三十五
+audio/n36-zh.mp3 zh 三十六
+audio/n37-zh.mp3 zh 三十七
+audio/n38-zh.mp3 zh 三十八
+audio/n39-zh.mp3 zh 三十九
+audio/n40-zh.mp3 zh 四十
+audio/n41-zh.mp3 zh 四十一
+audio/n42-zh.mp3 zh 四十二
+audio/n43-zh.mp3 zh 四十三
+audio/n44-zh.mp3 zh 四十四
+audio/n45-zh.mp3 zh 四十五
+audio/n46-zh.mp3 zh 四十六
+audio/n47-zh.mp3 zh 四十七
+audio/n48-zh.mp3 zh 四十八
+audio/n49-zh.mp3 zh 四十九
+audio/n50-zh.mp3 zh 五十
+audio/n51-zh.mp3 zh 五十一
+audio/n52-zh.mp3 zh 五十二
+audio/n53-zh.mp3 zh 五十三
+audio/n54-zh.mp3 zh 五十四
+audio/n55-zh.mp3 zh 五十五
+audio/n56-zh.mp3 zh 五十六
+audio/n57-zh.mp3 zh 五十七
+audio/n58-zh.mp3 zh 五十八
+audio/n59-zh.mp3 zh 五十九
+audio/n60-zh.mp3 zh 六十
+audio/n61-zh.mp3 zh 六十一
+audio/n62-zh.mp3 zh 六十二
+audio/n63-zh.mp3 zh 六十三
+audio/n64-zh.mp3 zh 六十四
+audio/n65-zh.mp3 zh 六十五
+audio/n66-zh.mp3 zh 六十六
+audio/n67-zh.mp3 zh 六十七
+audio/n68-zh.mp3 zh 六十八
+audio/n69-zh.mp3 zh 六十九
+audio/n70-zh.mp3 zh 七十
+audio/n71-zh.mp3 zh 七十一
+audio/n72-zh.mp3 zh 七十二
+audio/n73-zh.mp3 zh 七十三
+audio/n74-zh.mp3 zh 七十四
+audio/n75-zh.mp3 zh 七十五
+audio/n76-zh.mp3 zh 七十六
+audio/n77-zh.mp3 zh 七十七
+audio/n78-zh.mp3 zh 七十八
+audio/n79-zh.mp3 zh 七十九
+audio/n80-zh.mp3 zh 八十
+audio/n81-zh.mp3 zh 八十一
+audio/n82-zh.mp3 zh 八十二
+audio/n83-zh.mp3 zh 八十三
+audio/n84-zh.mp3 zh 八十四
+audio/n85-zh.mp3 zh 八十五
+audio/n86-zh.mp3 zh 八十六
+audio/n87-zh.mp3 zh 八十七
+audio/n88-zh.mp3 zh 八十八
+audio/n89-zh.mp3 zh 八十九
+audio/n90-zh.mp3 zh 九十
+audio/n91-zh.mp3 zh 九十一
+audio/n92-zh.mp3 zh 九十二
+audio/n93-zh.mp3 zh 九十三
+audio/n94-zh.mp3 zh 九十四
+audio/n95-zh.mp3 zh 九十五
+audio/n96-zh.mp3 zh 九十六
+audio/n97-zh.mp3 zh 九十七
+audio/n98-zh.mp3 zh 九十八
+audio/n99-zh.mp3 zh 九十九
+audio/n100-zh.mp3 zh 一百
+audio/n1-en.mp3 en one
+audio/n2-en.mp3 en two
+audio/n3-en.mp3 en three
+audio/n4-en.mp3 en four
+audio/n5-en.mp3 en five
+audio/n6-en.mp3 en six
+audio/n7-en.mp3 en seven
+audio/n8-en.mp3 en eight
+audio/n9-en.mp3 en nine
+audio/n10-en.mp3 en ten
+audio/n11-en.mp3 en eleven
+audio/n12-en.mp3 en twelve
+audio/n13-en.mp3 en thirteen
+audio/n14-en.mp3 en fourteen
+audio/n15-en.mp3 en fifteen
+audio/n16-en.mp3 en sixteen
+audio/n17-en.mp3 en seventeen
+audio/n18-en.mp3 en eighteen
+audio/n19-en.mp3 en nineteen
+audio/n20-en.mp3 en twenty
+audio/n21-en.mp3 en twenty one
+audio/n22-en.mp3 en twenty two
+audio/n23-en.mp3 en twenty three
+audio/n24-en.mp3 en twenty four
+audio/n25-en.mp3 en twenty five
+audio/n26-en.mp3 en twenty six
+audio/n27-en.mp3 en twenty seven
+audio/n28-en.mp3 en twenty eight
+audio/n29-en.mp3 en twenty nine
+audio/n30-en.mp3 en thirty
+audio/n31-en.mp3 en thirty one
+audio/n32-en.mp3 en thirty two
+audio/n33-en.mp3 en thirty three
+audio/n34-en.mp3 en thirty four
+audio/n35-en.mp3 en thirty five
+audio/n36-en.mp3 en thirty six
+audio/n37-en.mp3 en thirty seven
+audio/n38-en.mp3 en thirty eight
+audio/n39-en.mp3 en thirty nine
+audio/n40-en.mp3 en forty
+audio/n41-en.mp3 en forty one
+audio/n42-en.mp3 en forty two
+audio/n43-en.mp3 en forty three
+audio/n44-en.mp3 en forty four
+audio/n45-en.mp3 en forty five
+audio/n46-en.mp3 en forty six
+audio/n47-en.mp3 en forty seven
+audio/n48-en.mp3 en forty eight
+audio/n49-en.mp3 en forty nine
+audio/n50-en.mp3 en fifty
+audio/n51-en.mp3 en fifty one
+audio/n52-en.mp3 en fifty two
+audio/n53-en.mp3 en fifty three
+audio/n54-en.mp3 en fifty four
+audio/n55-en.mp3 en fifty five
+audio/n56-en.mp3 en fifty six
+audio/n57-en.mp3 en fifty seven
+audio/n58-en.mp3 en fifty eight
+audio/n59-en.mp3 en fifty nine
+audio/n60-en.mp3 en sixty
+audio/n61-en.mp3 en sixty one
+audio/n62-en.mp3 en sixty two
+audio/n63-en.mp3 en sixty three
+audio/n64-en.mp3 en sixty four
+audio/n65-en.mp3 en sixty five
+audio/n66-en.mp3 en sixty six
+audio/n67-en.mp3 en sixty seven
+audio/n68-en.mp3 en sixty eight
+audio/n69-en.mp3 en sixty nine
+audio/n70-en.mp3 en seventy
+audio/n71-en.mp3 en seventy one
+audio/n72-en.mp3 en seventy two
+audio/n73-en.mp3 en seventy three
+audio/n74-en.mp3 en seventy four
+audio/n75-en.mp3 en seventy five
+audio/n76-en.mp3 en seventy six
+audio/n77-en.mp3 en seventy seven
+audio/n78-en.mp3 en seventy eight
+audio/n79-en.mp3 en seventy nine
+audio/n80-en.mp3 en eighty
+audio/n81-en.mp3 en eighty one
+audio/n82-en.mp3 en eighty two
+audio/n83-en.mp3 en eighty three
+audio/n84-en.mp3 en eighty four
+audio/n85-en.mp3 en eighty five
+audio/n86-en.mp3 en eighty six
+audio/n87-en.mp3 en eighty seven
+audio/n88-en.mp3 en eighty eight
+audio/n89-en.mp3 en eighty nine
+audio/n90-en.mp3 en ninety
+audio/n91-en.mp3 en ninety one
+audio/n92-en.mp3 en ninety two
+audio/n93-en.mp3 en ninety three
+audio/n94-en.mp3 en ninety four
+audio/n95-en.mp3 en ninety five
+audio/n96-en.mp3 en ninety six
+audio/n97-en.mp3 en ninety seven
+audio/n98-en.mp3 en ninety eight
+audio/n99-en.mp3 en ninety nine
+audio/n100-en.mp3 en one hundred
+audio/a.mp3 en A
+audio/b.mp3 en B
+audio/c.mp3 en C
+audio/d.mp3 en D
+audio/e.mp3 en E
+audio/f.mp3 en F
+audio/g.mp3 en G
+audio/h.mp3 en H
+audio/i.mp3 en I
+audio/j.mp3 en J
+audio/k.mp3 en K
+audio/l.mp3 en L
+audio/m.mp3 en M
+audio/n.mp3 en N
+audio/o.mp3 en O
+audio/p.mp3 en P
+audio/q.mp3 en Q
+audio/r.mp3 en R
+audio/s.mp3 en S
+audio/t.mp3 en T
+audio/u.mp3 en U
+audio/v.mp3 en V
+audio/w.mp3 en W
+audio/x.mp3 en X
+audio/y.mp3 en Y
+audio/z.mp3 en Z
+audio/a-word.mp3 en apple
+audio/b-word.mp3 en ball
+audio/c-word.mp3 en cat
+audio/d-word.mp3 en dog
+audio/e-word.mp3 en elephant
+audio/f-word.mp3 en fish
+audio/g-word.mp3 en grapes
+audio/h-word.mp3 en hat
+audio/i-word.mp3 en ice cream
+audio/j-word.mp3 en juice
+audio/k-word.mp3 en kite
+audio/l-word.mp3 en lion
+audio/m-word.mp3 en moon
+audio/n-word.mp3 en nose
+audio/o-word.mp3 en orange
+audio/p-word.mp3 en panda
+audio/q-word.mp3 en queen
+audio/r-word.mp3 en rabbit
+audio/s-word.mp3 en sun
+audio/t-word.mp3 en tree
+audio/u-word.mp3 en umbrella
+audio/v-word.mp3 en violin
+audio/w-word.mp3 en whale
+audio/x-word.mp3 en xylophone
+audio/y-word.mp3 en yo-yo
+audio/z-word.mp3 en zebra
+audio/han1.mp3 zh 妈，妈妈。
+audio/han2.mp3 zh 爸，爸爸。
+audio/han3.mp3 zh 小，小手。
+audio/han4.mp3 zh 大，大人。
+audio/han5.mp3 zh 口，口袋。
+audio/han6.mp3 zh 手，手心。
+audio/han7.mp3 zh 耳，耳朵。
+audio/han8.mp3 zh 眼，眼睛。
+audio/han9.mp3 zh 太，太阳。
+audio/han10.mp3 zh 月，月亮。
+audio/han11.mp3 zh 猫，猫咪。
+audio/han12.mp3 zh 狗，狗狗。
+audio/han13.mp3 zh 山，山羊。
+audio/han14.mp3 zh 水，水杯。
+audio/han15.mp3 zh 火，火车。
+audio/han16.mp3 zh 木，木头。
+audio/han17.mp3 zh 花，花朵。
+audio/han18.mp3 zh 鸟，鸟儿。
+audio/han19.mp3 zh 鱼，鱼儿。
+audio/han20.mp3 zh 白，白云。
+audio/han21.mp3 zh 红，红花。
+audio/han22.mp3 zh 绿，绿色。
+audio/han23.mp3 zh 黄，黄色。
+audio/han24.mp3 zh 蓝，蓝天。
+audio/han25.mp3 zh 上，上山。
+audio/han26.mp3 zh 下，下雨。
+audio/han27.mp3 zh 左，左手。
+audio/han28.mp3 zh 右，右手。
+audio/han29.mp3 zh 里，里面。
+audio/han30.mp3 zh 外，外面。
+audio/han31.mp3 zh 开，开门。
+audio/han32.mp3 zh 关，关门。
+audio/han33.mp3 zh 早，早上。
+audio/han34.mp3 zh 晚，晚上。
+audio/han35.mp3 zh 春，春天。
+audio/han36.mp3 zh 夏，夏天。
+audio/han37.mp3 zh 秋，秋天。
+audio/han38.mp3 zh 冬，冬天。
+audio/han39.mp3 zh 苹，苹果。
+audio/han40.mp3 zh 香，香蕉。
+audio/han41.mp3 zh 西，西瓜。
+audio/han42.mp3 zh 草，草地。
+audio/han43.mp3 zh 石，石头。
+audio/han44.mp3 zh 天，天空。
+audio/han45.mp3 zh 雨，雨伞。
+audio/han46.mp3 zh 风，风筝。
+audio/han47.mp3 zh 书，书本。
+audio/han48.mp3 zh 门，门口。
+audio/py1.mp3 zh 波，波浪。
+audio/py2.mp3 zh 坡，山坡。
+audio/py3.mp3 zh 摸，摸头。
+audio/py4.mp3 zh 佛，佛像。
+audio/py5.mp3 zh 得，得到。
+audio/py6.mp3 zh 特，特别。
+audio/py7.mp3 zh 呢，呢子。
+audio/py8.mp3 zh 乐，快乐。
+audio/py9.mp3 zh 哥，哥哥。
+audio/py10.mp3 zh 科，科学。
+audio/py11.mp3 zh 喝，喝水。
+audio/py12.mp3 zh 鸡，小鸡。
+audio/py13.mp3 zh 七，七个。
+audio/py14.mp3 zh 西，西瓜。
+audio/py15.mp3 zh 知，知道。
+audio/py16.mp3 zh 吃，吃饭。
+audio/py17.mp3 zh 狮，狮子。
+audio/py18.mp3 zh 日，日出。
+audio/py19.mp3 zh 字，写字。
+audio/py20.mp3 zh 刺，刺猬。
+audio/py21.mp3 zh 丝，丝巾。
+audio/py22.mp3 zh 衣，衣服。
+audio/py23.mp3 zh 乌，乌鸦。
+audio/py24.mp3 zh 啊，张嘴说啊。
+audio/py25.mp3 zh 喔，公鸡喔喔叫。
+audio/py26.mp3 zh 鹅，白鹅。
+audio/py27.mp3 zh 衣，衣服。
+audio/py28.mp3 zh 乌，乌鸦。
+audio/py29.mp3 zh 鱼，小鱼。
+audio/py30.mp3 zh 爱，爱心。
+audio/py31.mp3 zh 杯，杯子。
+audio/py32.mp3 zh 水，水滴。
+audio/py33.mp3 zh 猫，小猫。
+audio/py34.mp3 zh 狗，小狗。
+audio/py35.mp3 zh 牛，小牛。
+audio/py36.mp3 zh 叶，树叶。
+audio/py37.mp3 zh 月，月亮。
+audio/py38.mp3 zh 耳，耳朵。
+audio/py39.mp3 zh 山，高山。
+audio/py40.mp3 zh 门，大门。
+audio/py41.mp3 zh 林，树林。
+audio/py42.mp3 zh 春，春天。
+audio/py43.mp3 zh 裙，裙子。
+audio/py44.mp3 zh 羊，山羊。
+audio/py45.mp3 zh 灯，台灯。
+audio/py46.mp3 zh 星，星星。
+audio/py47.mp3 zh 钟，闹钟。
+audio/py48.mp3 zh 妈，妈妈。
+audio/py49.mp3 zh 麻，芝麻。
+audio/py50.mp3 zh 马，小马。
+audio/py51.mp3 zh 骂，不骂人。
+audio/match-zh.mp3 zh 找一找，哪一个和它一样？
+audio/match-en.mp3 en Which one is the same?
+audio/pattern-zh.mp3 zh 接下来，是哪一个？
+audio/pattern-en.mp3 en Which one comes next?
+audio/good-zh.mp3 zh 答对啦！
+audio/good-en.mp3 en You got it!
+audio/again-zh.mp3 zh 仔细看看，再试一次。
+audio/again-en.mp3 en Look again. Give it another try.
+audio/story1-1.mp3 en apple
+audio/story1-2.mp3 en pear
+audio/story1-3.mp3 en basket
+audio/story1-4.mp3 en I see a red apple.
+audio/story1-5.mp3 en I see a green pear.
+audio/story1-6.mp3 en Put the fruit in the basket.
+audio/story2-1.mp3 en cat
+audio/story2-2.mp3 en dog
+audio/story2-3.mp3 en rabbit
+audio/story2-4.mp3 en The cat is sleeping.
+audio/story2-5.mp3 en The dog is running.
+audio/story2-6.mp3 en The rabbit can jump.
+audio/story3-1.mp3 en bird
+audio/story3-2.mp3 en tree
+audio/story3-3.mp3 en sky
+audio/story3-4.mp3 en Look at the little bird.
+audio/story3-5.mp3 en It is in the tree.
+audio/story3-6.mp3 en Now it flies into the sky.
+audio/story4-1.mp3 en bus
+audio/story4-2.mp3 en fire truck
+audio/story4-3.mp3 en excavator
+audio/story4-4.mp3 en The yellow bus goes to school.
+audio/story4-5.mp3 en The red fire truck sprays water.
+audio/story4-6.mp3 en The excavator digs a hole.
+audio/story5-1.mp3 en ball
+audio/story5-2.mp3 en book
+audio/story5-3.mp3 en box
+audio/story5-4.mp3 en I have a ball.
+audio/story5-5.mp3 en I have a book.
+audio/story5-6.mp3 en I put them in the box.
+audio/story6-1.mp3 en sun
+audio/story6-2.mp3 en cloud
+audio/story6-3.mp3 en rain
+audio/story6-4.mp3 en Here comes the sun.
+audio/story6-5.mp3 en A cloud hides the sun.
+audio/story6-6.mp3 en Here comes the rain.
+audio/story-turn.mp3 en Now it’s your turn.
+
+完整绘本及朗读
+插画是本项目使用 OpenAI 图像生成工具创作的原创场景。原 book1~book6 各有三幅单页图，后续每本用九格画稿提供新的故事场景。所有角色和情节为本项目编写。各书有 12 页双语故事和中文观察问答。英文朗读用 Kokoro af_maple，中文朗读用 zf_002，语音合成说明及许可同上。
+
+art/book1.webp 果园野餐 / An Orchard Picnic
+audio/tale1-1-zh.mp3 zh 团团铺好小毯子。谁会来野餐呢？
+audio/tale1-1-en.mp3 en A picnic for two! But who will come?
+audio/tale1-2-zh.mp3 zh 我看见一个红苹果。
+audio/tale1-2-en.mp3 en I see a red apple.
+audio/tale1-3-zh.mp3 zh 我看见一个绿梨。
+audio/tale1-3-en.mp3 en I see a green pear.
+audio/tale1-4-zh.mp3 zh 苹果和梨，都放进篮子里！
+audio/tale1-4-en.mp3 en In the basket they go!
+audio/tale1-5-zh.mp3 zh 哎呀，苹果滚走了！
+audio/tale1-5-en.mp3 en Oops! The apple rolls away.
+audio/tale1-6-zh.mp3 zh 我追着苹果跑下小山坡。
+audio/tale1-6-en.mp3 en Down the hill I go!
+audio/tale1-7-zh.mp3 zh 草丛里红红的，是我的苹果吗？
+audio/tale1-7-en.mp3 en Something red! Is it my apple?
+audio/tale1-8-zh.mp3 zh 又是红红的！这次是一朵花。
+audio/tale1-8-en.mp3 en A red flower! Still no apple.
+audio/tale1-9-zh.mp3 zh 小瓢虫，你看见我的苹果了吗？
+audio/tale1-9-en.mp3 en Hello, little ladybug. Have you seen it?
+audio/tale1-10-zh.mp3 zh 两只长耳朵冒了出来。还有我的苹果！
+audio/tale1-10-en.mp3 en Two long ears pop up. And my apple!
+audio/tale1-11-zh.mp3 zh 谢谢你，小兔子。你饿不饿呀？
+audio/tale1-11-en.mp3 en Thank you, Rabbit. Are you hungry?
+audio/tale1-12-zh.mp3 zh 说好两个人野餐，怎么变成三个啦？
+audio/tale1-12-en.mp3 en A picnic for two? Make that three!
+audio/tale1-question.mp3 zh 最后还有谁来野餐？
+audio/tale1-answer.mp3 zh 找找盘子旁边那只小瓢虫。
+
+art/book2.webp 谁醒了？ / Who Is Awake?
+audio/tale2-1-zh.mp3 zh 太阳出来了，花园醒了。
+audio/tale2-1-en.mp3 en The sun is up. The garden is awake.
+audio/tale2-2-zh.mp3 zh 小猫还在睡觉。
+audio/tale2-2-en.mp3 en The cat is sleeping.
+audio/tale2-3-zh.mp3 zh 小鸟唱起歌来。早上好，小猫！
+audio/tale2-3-en.mp3 en A bird sings. Good morning, Cat!
+audio/tale2-4-zh.mp3 zh 一只耳朵动了动。小猫接着睡。
+audio/tale2-4-en.mp3 en One ear wiggles. The cat sleeps on.
+audio/tale2-5-zh.mp3 zh 小狗跑来了。
+audio/tale2-5-en.mp3 en The dog is running.
+audio/tale2-6-zh.mp3 zh 汪汪！小猫，起来玩吧！
+audio/tale2-6-en.mp3 en Woof, woof! Time to play!
+audio/tale2-7-zh.mp3 zh 小猫用爪子捂住了鼻子。
+audio/tale2-7-en.mp3 en The cat hides her nose.
+audio/tale2-8-zh.mp3 zh 小兔子蹦得真高！
+audio/tale2-8-en.mp3 en The rabbit can jump.
+audio/tale2-9-zh.mp3 zh 扑通！一片小羽毛飘了起来。
+audio/tale2-9-en.mp3 en Hop! Up floats a little feather.
+audio/tale2-10-zh.mp3 zh 小羽毛落在粉红色的小鼻子上。
+audio/tale2-10-en.mp3 en It lands on a little pink nose.
+audio/tale2-11-zh.mp3 zh 阿嚏！谁想和我玩呀？
+audio/tale2-11-en.mp3 en Achoo! Who wants to play?
+audio/tale2-12-zh.mp3 zh 咦，怎么你们俩都睡着啦？
+audio/tale2-12-en.mp3 en Oh! Now my friends are asleep.
+audio/tale2-question.mp3 zh 最后谁还醒着？
+audio/tale2-answer.mp3 zh 小猫醒了，小狗和小兔子都睡着了。
+
+art/book3.webp 小鸟去哪儿 / A Ribbon for a Nest
+audio/tale3-1-zh.mp3 zh 看，那只黄黄的小鸟。
+audio/tale3-1-en.mp3 en Look at the little bird.
+audio/tale3-2-zh.mp3 zh 它停在一棵大树上。
+audio/tale3-2-en.mp3 en It is in the tree.
+audio/tale3-3-zh.mp3 zh 小鸟说，我想要一张软软的床。
+audio/tale3-3-en.mp3 en I need a soft bed, says Bird.
+audio/tale3-4-zh.mp3 zh 风里飘着什么呀？
+audio/tale3-4-en.mp3 en What is that in the wind?
+audio/tale3-5-zh.mp3 zh 小鸟飞上天空，追了过去。
+audio/tale3-5-en.mp3 en Now it flies into the sky.
+audio/tale3-6-zh.mp3 zh 一条白丝带！铺在窝里正合适。
+audio/tale3-6-en.mp3 en A white ribbon! Just right for my nest.
+audio/tale3-7-zh.mp3 zh 飞呀飞，丝带拖得好长好长。
+audio/tale3-7-en.mp3 en Up, up! The ribbon is so long.
+audio/tale3-8-zh.mp3 zh 呼！一阵风卷走了丝带。
+audio/tale3-8-en.mp3 en Whoosh! The wind takes it away.
+audio/tale3-9-zh.mp3 zh 小鸭子在池塘里接住了它。
+audio/tale3-9-en.mp3 en Duck catches it in the pond.
+audio/tale3-10-zh.mp3 zh 你叼一头，我叼一头，一起走！
+audio/tale3-10-en.mp3 en One end each. Here we go!
+audio/tale3-11-zh.mp3 zh 小鸟把丝带一圈圈铺进窝里。
+audio/tale3-11-en.mp3 en In goes the ribbon, round and round.
+audio/tale3-12-zh.mp3 zh 终于有张软软的床了。晚安，小鸭子。
+audio/tale3-12-en.mp3 en A soft bed at last. Good night, Duck.
+audio/tale3-question.mp3 zh 小鸟的床里多了什么？
+audio/tale3-answer.mp3 zh 是小鸭子帮它找回来的白丝带。
+
+art/book4.webp 城市出发啦 / A Tree for the School
+audio/tale4-1-zh.mp3 zh 黄色校车开到了学校。
+audio/tale4-1-en.mp3 en The yellow bus goes to school.
+audio/tale4-2-zh.mp3 zh 操场晒得发烫，连一点树荫都没有。
+audio/tale4-2-en.mp3 en The playground is hot. No shade today!
+audio/tale4-3-zh.mp3 zh 我们来种一棵树吧！
+audio/tale4-3-en.mp3 en Let us grow a tree!
+audio/tale4-4-zh.mp3 zh 一辆小货车送来了一棵小树。
+audio/tale4-4-en.mp3 en A little truck brings a little tree.
+audio/tale4-5-zh.mp3 zh 挖掘机挖了一个坑。
+audio/tale4-5-en.mp3 en The excavator digs a hole.
+audio/tale4-6-zh.mp3 zh 小树站好啦。把土轻轻拍一拍。
+audio/tale4-6-en.mp3 en In goes the tree. Pat, pat, pat.
+audio/tale4-7-zh.mp3 zh 小树渴了，可是水壶空了！
+audio/tale4-7-en.mp3 en The tree is thirsty. Our can is empty!
+audio/tale4-8-zh.mp3 zh 看，红色的消防车来了。
+audio/tale4-8-en.mp3 en Here comes a red fire truck.
+audio/tale4-9-zh.mp3 zh 消防车喷出了一道水花。
+audio/tale4-9-en.mp3 en The red fire truck sprays water.
+audio/tale4-10-zh.mp3 zh 细细的水花，像给小树下了一场雨。
+audio/tale4-10-en.mp3 en A soft shower for our little tree.
+audio/tale4-11-zh.mp3 zh 一天又一天，小树慢慢长高了。
+audio/tale4-11-en.mp3 en Day by day, the tree grows tall.
+audio/tale4-12-zh.mp3 zh 现在，大家都有树荫可以乘凉啦！
+audio/tale4-12-en.mp3 en Now there is shade for everyone!
+audio/tale4-question.mp3 zh 哪辆车帮小树喝到了水？
+audio/tale4-answer.mp3 zh 红色消防车。挖掘机还帮忙挖了树坑。
+
+art/book5.webp 小熊收玩具 / Where Is Bunny?
+audio/tale5-1-zh.mp3 zh 快睡觉了，我的小兔玩偶呢？
+audio/tale5-1-en.mp3 en It is almost bedtime. Where is Bunny?
+audio/tale5-2-zh.mp3 zh 她在椅子下面吗？
+audio/tale5-2-en.mp3 en Is she under the chair?
+audio/tale5-3-zh.mp3 zh 没有。我倒是找到了红皮球。
+audio/tale5-3-en.mp3 en No. I found my red ball.
+audio/tale5-4-zh.mp3 zh 她藏在靠垫后面吗？
+audio/tale5-4-en.mp3 en Is she behind the pillow?
+audio/tale5-5-zh.mp3 zh 也没有。这里有一本蓝色的书。
+audio/tale5-5-en.mp3 en No. I found my blue book.
+audio/tale5-6-zh.mp3 zh 书里有只小兔子！
+audio/tale5-6-en.mp3 en A bunny in the book!
+audio/tale5-7-zh.mp3 zh 可我没法抱着书里的小兔子睡呀。
+audio/tale5-7-en.mp3 en But I cannot cuddle a picture.
+audio/tale5-8-zh.mp3 zh 要不，我先把屋子收拾好吧。
+audio/tale5-8-en.mp3 en Maybe I need a tidy room.
+audio/tale5-9-zh.mp3 zh 皮球和书，都放进箱子里。
+audio/tale5-9-en.mp3 en I put them in the box.
+audio/tale5-10-zh.mp3 zh 咦，怎么有两只软耳朵露了出来？
+audio/tale5-10-en.mp3 en Two soft ears stick out.
+audio/tale5-11-zh.mp3 zh 原来你在这儿！终于找到你啦！
+audio/tale5-11-en.mp3 en There you are! I found you!
+audio/tale5-12-zh.mp3 zh 再抱一下。小兔子，晚安。
+audio/tale5-12-en.mp3 en One last hug. Good night, Bunny.
+audio/tale5-question.mp3 zh 小熊看见什么，才找到了小兔？
+audio/tale5-answer.mp3 zh 是两只从箱子旁边露出来的长耳朵。
+
+art/book6.webp 要下雨啦 / A Little Boat for a Rainy Day
+audio/tale6-1-zh.mp3 zh 太阳升起来了。
+audio/tale6-1-en.mp3 en Here comes the sun.
+audio/tale6-2-zh.mp3 zh 我折了一只小纸船。
+audio/tale6-2-en.mp3 en I made a little paper boat.
+audio/tale6-3-zh.mp3 zh 一朵云遮住了太阳。
+audio/tale6-3-en.mp3 en A cloud hides the sun.
+audio/tale6-4-zh.mp3 zh 哎呀，先带小船回屋吧。
+audio/tale6-4-en.mp3 en Oh, no! Back inside we go.
+audio/tale6-5-zh.mp3 zh 滴答，滴答，下雨啦。
+audio/tale6-5-en.mp3 en Here comes the rain.
+audio/tale6-6-zh.mp3 zh 小纸船在窗边等呀等。
+audio/tale6-6-en.mp3 en My little boat waits by the window.
+audio/tale6-7-zh.mp3 zh 一滴，两滴。咦，雨停了！
+audio/tale6-7-en.mp3 en One drop. Two drops. Then no more.
+audio/tale6-8-zh.mp3 zh 看呀，花园里多了一个小水坑。
+audio/tale6-8-en.mp3 en Look! A puddle in the garden.
+audio/tale6-9-zh.mp3 zh 我的小船有一片湖啦！
+audio/tale6-9-en.mp3 en My boat has a lake!
+audio/tale6-10-zh.mp3 zh 可是，小船怎么不动呀？
+audio/tale6-10-en.mp3 en But the boat is stuck.
+audio/tale6-11-zh.mp3 zh 轻轻吹一口气，出发啦！
+audio/tale6-11-en.mp3 en A little puff of air. Off it goes!
+audio/tale6-12-zh.mp3 zh 谢谢你，小雨。谢谢你送我的小湖。
+audio/tale6-12-en.mp3 en Thank you, rain, for my little lake.
+audio/tale6-question.mp3 zh 小船靠什么动了起来？
+audio/tale6-answer.mp3 zh 一小口气吹过去，就像起了一阵小风。
+
+art/book7.webp 小象的喷泉 / The Little Fountain
+audio/tale7-1-zh.mp3 zh 一头小象热得直扇耳朵。
+audio/tale7-1-en.mp3 en A little elephant is hot.
+audio/tale7-2-zh.mp3 zh 两只大耳朵，扇来一点点风。
+audio/tale7-2-en.mp3 en His big ears make a little breeze.
+audio/tale7-3-zh.mp3 zh 小树，能借我一点树荫吗？
+audio/tale7-3-en.mp3 en Can I borrow your shade, little tree?
+audio/tale7-4-zh.mp3 zh 小象发现了一池清水。
+audio/tale7-4-en.mp3 en He finds a pool of water.
+audio/tale7-5-zh.mp3 zh 还有一只小鸟，也在池边等着。
+audio/tale7-5-en.mp3 en A little bird is waiting too.
+audio/tale7-6-zh.mp3 zh 小鸟把一只脚伸进水里。
+audio/tale7-6-en.mp3 en The bird dips one foot in.
+audio/tale7-7-zh.mp3 zh 一只脚？我可是有四只脚呢！
+audio/tale7-7-en.mp3 en One foot? I have four!
+audio/tale7-8-zh.mp3 zh 四只脚都泡进去了。可是背上还热呀。
+audio/tale7-8-en.mp3 en Four feet in. My back is still hot.
+audio/tale7-9-zh.mp3 zh 我的长鼻子能帮忙吗？
+audio/tale7-9-en.mp3 en What can my long nose do?
+audio/tale7-10-zh.mp3 zh 哗啦！洗个澡，真凉快！
+audio/tale7-10-en.mp3 en Splash! What a cool bath!
+audio/tale7-11-zh.mp3 zh 我也想冲个澡，可以吗？
+audio/tale7-11-en.mp3 en Can I have a shower too?
+audio/tale7-12-zh.mp3 zh 送你一座小小的喷泉！
+audio/tale7-12-en.mp3 en A little fountain, just for you!
+audio/tale7-question.mp3 zh 小象用什么给小鸟喷水？
+audio/tale7-answer.mp3 zh 它用长长的鼻子，喷出一朵小水花。
+audio/story7-1.mp3 en elephant
+audio/story7-2.mp3 en water
+audio/story7-3.mp3 en splash
+
+art/book8.webp 海里的歌声 / A Song in the Sea
+audio/tale8-1-zh.mp3 zh 一条小鱼游过来了。
+audio/tale8-1-en.mp3 en A little fish swims by.
+audio/tale8-2-zh.mp3 zh 呜，呜！谁在唱歌呀？
+audio/tale8-2-en.mp3 en Hoo! What is that sound?
+audio/tale8-3-zh.mp3 zh 是贝壳吗？贝壳只会吐泡泡。
+audio/tale8-3-en.mp3 en Is it a shell? No, just bubbles.
+audio/tale8-4-zh.mp3 zh 一只海龟挥挥手，向小鱼问好。
+audio/tale8-4-en.mp3 en A sea turtle waves hello.
+audio/tale8-5-zh.mp3 zh 刚才是你在唱歌吗？
+audio/tale8-5-en.mp3 en Did you sing that song?
+audio/tale8-6-zh.mp3 zh 不是我！咱们一起找找吧。
+audio/tale8-6-en.mp3 en Not me! Let us look together.
+audio/tale8-7-zh.mp3 zh 它们游过一大片海草。
+audio/tale8-7-en.mp3 en They swim through a forest of seaweed.
+audio/tale8-8-zh.mp3 zh 歌声越来越响了。
+audio/tale8-8-en.mp3 en The song gets louder and louder.
+audio/tale8-9-zh.mp3 zh 好大一条尾巴！那是谁呀？
+audio/tale8-9-en.mp3 en A giant tail! Who is there?
+audio/tale8-10-zh.mp3 zh 一头大鲸鱼喷出一团水雾。
+audio/tale8-10-en.mp3 en A big whale blows a spray of mist.
+audio/tale8-11-zh.mp3 zh 鲸鱼唱起歌，海水都跟着轻轻颤动。
+audio/tale8-11-en.mp3 en The whale sings. The water hums.
+audio/tale8-12-zh.mp3 zh 一首大大的歌，唱给两个小小的朋友。
+audio/tale8-12-en.mp3 en One big song. Two little friends.
+audio/tale8-question.mp3 zh 谁在海里唱歌？
+audio/tale8-answer.mp3 zh 是大鲸鱼。小鱼和海龟都听见了。
+audio/story8-1.mp3 en fish
+audio/story8-2.mp3 en turtle
+audio/story8-3.mp3 en whale
+
+art/book9.webp 花园来客 / One Flower, Two Friends
+audio/tale9-1-zh.mp3 zh 这儿有一朵黄花。
+audio/tale9-1-en.mp3 en Here is a yellow flower.
+audio/tale9-2-zh.mp3 zh 一只小蜜蜂正在找早餐。
+audio/tale9-2-en.mp3 en One little bee is looking for breakfast.
+audio/tale9-3-zh.mp3 zh 小蜜蜂落在了黄花上。
+audio/tale9-3-en.mp3 en The bee lands on the flower.
+audio/tale9-4-zh.mp3 zh 嗡嗡嗡，我的脚怎么变黄啦？
+audio/tale9-4-en.mp3 en Buzz! My feet are yellow!
+audio/tale9-5-zh.mp3 zh 一只蓝蝴蝶飞来做客。
+audio/tale9-5-en.mp3 en A butterfly comes to visit.
+audio/tale9-6-zh.mp3 zh 小小的花朵，弯下了腰。
+audio/tale9-6-en.mp3 en The flower bends down low.
+audio/tale9-7-zh.mp3 zh 我们俩都站得下吗？
+audio/tale9-7-en.mp3 en Can we both fit?
+audio/tale9-8-zh.mp3 zh 你先来吧。我可以等一等。
+audio/tale9-8-en.mp3 en You go first. I can wait.
+audio/tale9-9-zh.mp3 zh 现在轮到我啦！
+audio/tale9-9-en.mp3 en Now it is my turn!
+audio/tale9-10-zh.mp3 zh 看，旁边又开了一朵花。
+audio/tale9-10-en.mp3 en Look! A second flower opens.
+audio/tale9-11-zh.mp3 zh 一朵给你，一朵给我。
+audio/tale9-11-en.mp3 en One for you and one for me.
+audio/tale9-12-zh.mp3 zh 再看看，到处都是花啦！
+audio/tale9-12-en.mp3 en And look how many are open now!
+audio/tale9-question.mp3 zh 一开始只有一朵花，两个朋友怎么办？
+audio/tale9-answer.mp3 zh 一个先来，一个等一等。它们轮流采花蜜。
+audio/story9-1.mp3 en flower
+audio/story9-2.mp3 en bee
+audio/story9-3.mp3 en butterfly
+
+art/book10.webp 团团的早餐 / Breakfast for Two
+audio/tale10-1-zh.mp3 zh 我有一片香喷喷的面包。
+audio/tale10-1-en.mp3 en I have a slice of bread.
+audio/tale10-2-zh.mp3 zh 咚咚咚！谁在敲门呀？
+audio/tale10-2-en.mp3 en Knock, knock! Who is there?
+audio/tale10-3-zh.mp3 zh 是我的朋友小老鼠。
+audio/tale10-3-en.mp3 en It is my friend, Little Mouse.
+audio/tale10-4-zh.mp3 zh 桌上还有一个鸡蛋。
+audio/tale10-4-en.mp3 en Here is an egg.
+audio/tale10-5-zh.mp3 zh 一个盘子，两只饿肚子的小家伙。
+audio/tale10-5-en.mp3 en One plate. Two hungry friends.
+audio/tale10-6-zh.mp3 zh 给你找到了一个小盘子！
+audio/tale10-6-en.mp3 en A little plate for you!
+audio/tale10-7-zh.mp3 zh 一半给你，一半给我。
+audio/tale10-7-en.mp3 en We can share the egg and the toast.
+audio/tale10-8-zh.mp3 zh 我喝了一口牛奶。
+audio/tale10-8-en.mp3 en I drink some milk.
+audio/tale10-9-zh.mp3 zh 小老鼠也有一只小杯子。
+audio/tale10-9-en.mp3 en Mouse has a little cup too.
+audio/tale10-10-zh.mp3 zh 小老鼠，你笑什么呀？
+audio/tale10-10-en.mp3 en Why are you laughing, Mouse?
+audio/tale10-11-zh.mp3 zh 我们都长出了白白的牛奶胡子！
+audio/tale10-11-en.mp3 en We both have milk mustaches!
+audio/tale10-12-zh.mp3 zh 两个空盘子，两只饱饱的小肚子。
+audio/tale10-12-en.mp3 en Two empty plates. Two happy tummies.
+audio/tale10-question.mp3 zh 团团和小老鼠为什么都笑了？
+audio/tale10-answer.mp3 zh 它们喝完牛奶，嘴边都多了一圈白胡子。
+audio/story10-1.mp3 en bread
+audio/story10-2.mp3 en egg
+audio/story10-3.mp3 en milk
+
+art/book11.webp 帽子飞走了 / The Flying Hat
+audio/tale11-1-zh.mp3 zh 我戴上了黄色的小草帽。
+audio/tale11-1-en.mp3 en I put on my hat.
+audio/tale11-2-zh.mp3 zh 今天的风，最适合放风筝了。
+audio/tale11-2-en.mp3 en It is a good day for a kite.
+audio/tale11-3-zh.mp3 zh 我的风筝飞上了天。
+audio/tale11-3-en.mp3 en My kite flies up.
+audio/tale11-4-zh.mp3 zh 再高一点！你还能看见它吗？
+audio/tale11-4-en.mp3 en Higher, higher! Can you see it?
+audio/tale11-5-zh.mp3 zh 呀，风把我的帽子吹跑了！
+audio/tale11-5-en.mp3 en The wind takes my hat!
+audio/tale11-6-zh.mp3 zh 帽子打着滚，经过一只打瞌睡的绵羊。
+audio/tale11-6-en.mp3 en It rolls past a sleepy sheep.
+audio/tale11-7-zh.mp3 zh 帽子轻轻一跳，越过一条小溪。
+audio/tale11-7-en.mp3 en It skips over a little stream.
+audio/tale11-8-zh.mp3 zh 扑的一声，落在乌龟背上。
+audio/tale11-8-en.mp3 en It lands on a turtle.
+audio/tale11-9-zh.mp3 zh 我的帽子怎么自己走起来了？
+audio/tale11-9-en.mp3 en My hat is walking!
+audio/tale11-10-zh.mp3 zh 小乌龟，原来是你捡到了我的帽子。
+audio/tale11-10-en.mp3 en Hello, Turtle! You found my hat.
+audio/tale11-11-zh.mp3 zh 我知道啦，你也想在帽子底下乘凉。
+audio/tale11-11-en.mp3 en You like the shade too, I see.
+audio/tale11-12-zh.mp3 zh 来挨着我坐吧，帽檐下能坐两个呢。
+audio/tale11-12-en.mp3 en Come sit with me. There is room for two.
+audio/tale11-question.mp3 zh 帽子为什么会走路？
+audio/tale11-answer.mp3 zh 小乌龟在帽子下面，一步一步往前走呢。
+audio/story11-1.mp3 en hat
+audio/story11-2.mp3 en kite
+audio/story11-3.mp3 en wind
+
+art/book12.webp 留一盏星光 / One More Star
+audio/tale12-1-zh.mp3 zh 今晚的月亮好亮呀。
+audio/tale12-1-en.mp3 en The moon is bright.
+audio/tale12-2-zh.mp3 zh 小熊趴在窗边，数着村子里的灯。
+audio/tale12-2-en.mp3 en Bear counts the lights in the village.
+audio/tale12-3-zh.mp3 zh 我看见一颗小星星。
+audio/tale12-3-en.mp3 en I see a little star.
+audio/tale12-4-zh.mp3 zh 小星星，晚安。
+audio/tale12-4-en.mp3 en Good night, little star.
+audio/tale12-5-zh.mp3 zh 一片云把星星挡住了。
+audio/tale12-5-en.mp3 en A cloud covers the star.
+audio/tale12-6-zh.mp3 zh 我的星星去哪儿了？
+audio/tale12-6-en.mp3 en Where did my star go?
+audio/tale12-7-zh.mp3 zh 小熊想到了一个好办法。
+audio/tale12-7-en.mp3 en Bear has an idea.
+audio/tale12-8-zh.mp3 zh 拿起黄色蜡笔，画一颗小星星。
+audio/tale12-8-en.mp3 en A yellow crayon. A little star.
+audio/tale12-9-zh.mp3 zh 小熊把画好的星星贴在窗上。
+audio/tale12-9-en.mp3 en Bear puts the star in the window.
+audio/tale12-10-zh.mp3 zh 云朵慢慢地飘走了。
+audio/tale12-10-en.mp3 en The cloud moves on.
+audio/tale12-11-zh.mp3 zh 两颗小星星，互相道晚安。
+audio/tale12-11-en.mp3 en Two little stars say good night.
+audio/tale12-12-zh.mp3 zh 小熊也该睡觉啦。
+audio/tale12-12-en.mp3 en It is time for bed.
+audio/tale12-question.mp3 zh 一颗星星在天上，另一颗在哪里？
+audio/tale12-answer.mp3 zh 另一颗在窗上，是小熊用蜡笔画出来的。
+audio/story12-1.mp3 en moon
+audio/story12-2.mp3 en star
+audio/story12-3.mp3 en bed
+
+art/nature.webp 和 art/daily.webp 为后六本的十八幅主题插画。
+art/lex0.webp 至 art/lex5.webp 为本项目用 OpenAI 图像生成工具创作的词汇图集。数字七、香蕉和方位等局部例图用原创 SVG 绘制。拼音第四声选用“不骂人”的例词。

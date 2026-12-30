@@ -9,9 +9,11 @@ paint.svg 彩虹笔触，pen.svg 画笔
 move.svg 企鹅亲子，bird0.svg 收翅，bird65.svg 展翅，bird125.svg 抬翅
 鼓声由项目原创 Web Audio 振荡器与音量包络实时合成，无采样、歌曲或旋律。
 
-clips 中每行文件均为项目自写短句，由本机 MyShell.ai MeloTTS 中英单说话人模型合成。0 是中文，1 是英文。按主项目流程使用 sherpa-onnx-node 2.0.4，sid 0，语速 0.87，ffmpeg 响度归一化后输出 24 kHz MP3。无录音、系统语音再分发或远程合成。随项目发布时保留本说明及 MeloTTS.txt（MyShell.ai，MIT，与所用模型所附 LICENSE 一致）。不发布模型和工具。
-https://huggingface.co/myshell-ai/MeloTTS-Chinese
-https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
+clips 中每行文件均为项目自写短句。0 是中文，1 是英文。口语采用 Hexgrad Kokoro-82M-v1.1-zh（Apache-2.0）在本机合成，普通话 zf_002，美式英语 af_maple。按词句校对音素，单独制作短词和数词，调节响度，导出为 24 kHz 单声道 MP3。只分发生成的语音，不含模型、系统语音或第三方录音。
+https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2
+https://www.apache.org/licenses/LICENSE-2.0
+随附 MeloTTS.txt 是初版语音工具的历史许可声明。
 ball0.mp3 先把球放进盒子
 ball1.mp3 Put the ball in first
 book0.mp3 再收好小书
@@ -64,3 +66,5 @@ together0.mp3 和大人一起玩
 together1.mp3 Play with a grown-up
 thanks0.mp3 谢谢你一起玩
 thanks1.mp3 Thanks for playing
+
+art 目录内活动封面为本项目使用 OpenAI 图像生成工具制作的原创绘本插画，切分、压缩后存入本地。

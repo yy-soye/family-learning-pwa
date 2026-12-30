@@ -42,8 +42,11 @@ https://commons.wikimedia.org/wiki/File:Heal_thy_life.jpg
 taxi.webp | Tdorante10 | SA4
 https://commons.wikimedia.org/wiki/File:Pre-facelift_Ford_Transit_Connect_New_York_City_yellow_taxicab.jpg
 
-插画为本项目原创 SVG。语音由 MyShell.ai MeloTTS 中英模型本机合成，模型随附 MIT 许可见 MeloTTS.txt。
-https://github.com/myshell-ai/MeloTTS
-https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
-https://huggingface.co/myshell-ai/MeloTTS-Chinese
-全部 94 个 MP3 均为本项目原创短句与单词的离线合成语音，未导出系统语音。手持苹果与入篮示范使用 hand.webp 和 basket.webp。所有插画和应用图标由项目自行绘制。字体由设备提供，未附带字体及第三方播放器。
+插画包括本项目绘制的 SVG 和用 OpenAI 图像生成工具为本项目创作的绘本插画。口语采用 Hexgrad Kokoro-82M-v1.1-zh（Apache-2.0）在本机合成，普通话 zf_002，美式英语 af_maple。按词句校对音素，单独制作短词和数词，调节响度，导出为 24 kHz 单声道 MP3。只分发生成的语音，不含模型、系统语音或第三方录音。
+https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2
+https://www.apache.org/licenses/LICENSE-2.0
+随附 MeloTTS.txt 是初版语音工具的历史许可声明。
+全部 94 个 MP3 均为本项目原创短句与单词的离线合成语音，未导出系统语音。手持苹果与入篮示范使用 hand.webp 和 basket.webp。应用图标由项目自行绘制。字体由设备提供，未附带字体及第三方播放器。
+绘本场景、课程封面与故事插画使用本项目生成的原创插画，未使用参考应用的截图或角色。
+引导音频由本项目用 Hexgrad Kokoro-82M-v1.1-zh 离线合成。央视节目仅提供信息和官方网页外链，页面配图为本项目原创示意，未分发央视节目及海报。

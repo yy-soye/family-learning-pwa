@@ -1,0 +1,99 @@
+import{characterPicture as e}from"./word-art.js";const t=[[`妈妈`,`mā ma`,`👩`,`和妈妈抱一抱`],[`爸爸`,`bà ba`,`👨`,`和爸爸击个掌`],[`小手`,`xiǎo shǒu`,`small`,`举起你的小手`],[`大人`,`dà rén`,`grown`,`和大人比比谁更高`],[`口袋`,`kǒu dai`,`pocket`,`找找衣服上的口袋`],[`手心`,`shǒu xīn`,`palm`,`在手心画个小圆圈`],[`耳朵`,`ěr duo`,`👂`,`用耳朵听听周围的声音`],[`眼睛`,`yǎn jing`,`👀`,`眨一眨眼睛`],[`太阳`,`tài yáng`,`☀️`,`两手围成圆圆的太阳`],[`月亮`,`yuè liang`,`🌙`,`手指弯弯，像小月牙`],[`猫咪`,`māo mī`,`🐱`,`学小猫轻轻叫`],[`狗狗`,`gǒu gou`,`🐶`,`小狗摇摇小尾巴`],[`山羊`,`shān yáng`,`🐐`,`伸出两根手指做羊角`],[`水杯`,`shuǐ bēi`,`cup`,`找一找你的水杯`],[`火车`,`huǒ chē`,`🚂`,`呜——小火车出发啦`],[`木头`,`mù tou`,`🪵`,`看看木头上的圆圈`],[`花朵`,`huā duǒ`,`🌸`,`两手托起小脸开朵花`],[`鸟儿`,`niǎo ér`,`🐦`,`张开胳膊学小鸟飞`],[`鱼儿`,`yú ér`,`🐟`,`双手合起来学小鱼游`],[`白云`,`bái yún`,`cloud`,`白白的云像什么？`],[`红花`,`hóng huā`,`red`,`找一件红色的东西`],[`绿色`,`lǜ sè`,`green`,`找一片绿色的叶子`],[`黄色`,`huáng sè`,`yellow`,`香蕉也是黄色的`],[`蓝天`,`lán tiān`,`sky`,`蓝蓝的天空真高呀`],[`上山`,`shàng shān`,`up`,`手指往上爬`],[`下雨`,`xià yǔ`,`🌧️`,`手指变雨滴，往下落`],[`左手`,`zuǒ shǒu`,`left`,`伸出你的左手`],[`右手`,`yòu shǒu`,`right`,`伸出你的右手`],[`里面`,`lǐ mian`,`in`,`把小球放进盒子里`],[`外面`,`wài mian`,`out`,`把小球拿到盒子外`],[`开门`,`kāi mén`,`open`,`两手向两边打开`],[`关门`,`guān mén`,`close`,`两手合起来关上门`],[`早上`,`zǎo shang`,`🌅`,`伸个懒腰，说早安`],[`晚上`,`wǎn shang`,`🌃`,`天黑了，说晚安`],[`春天`,`chūn tiān`,`🌱`,`小芽钻出了泥土`],[`夏天`,`xià tiān`,`🏖️`,`夏天好热，扇扇风`],[`秋天`,`qiū tiān`,`🍁`,`小手学树叶飘落`],[`冬天`,`dōng tiān`,`⛄`,`一起堆个大雪人`],[`苹果`,`píng guǒ`,`🍎`,`红苹果圆溜溜`],[`香蕉`,`xiāng jiāo`,`🍌`,`香蕉弯弯像月牙`],[`西瓜`,`xī guā`,`🍉`,`找找黑黑的西瓜籽`],[`草地`,`cǎo dì`,`grass`,`小草尖尖，向上长`],[`石头`,`shí tou`,`🪨`,`小拳头像一块石头`],[`天空`,`tiān kōng`,`heaven`,`天空中有什么在飞？`],[`雨伞`,`yǔ sǎn`,`☂️`,`手臂撑起一把伞`],[`风筝`,`fēng zheng`,`kite`,`风吹来了，风筝飞高高`],[`书本`,`shū běn`,`📖`,`翻一翻喜欢的绘本`],[`门口`,`mén kǒu`,`entry`,`门口的小脚垫在哪里？`]].map(([e,t,n,r],i)=>({id:i+1,word:e,char:e[0],py:t,picture:n,tip:r})),n=e=>t[e-1],r=[[`和家人在一起`,1,2,3,4],[`小身体和衣服`,5,6,7,8],[`动物朋友`,11,12,18,19],[`山野和天空`,9,10,13,17],[`发现颜色`,20,21,22,23],[`看看这边`,25,26,27,28],[`里外和开关`,29,30,31,32],[`一天的光景`,33,34,24,44],[`四季的变化`,35,36,37,38],[`野餐篮`,39,40,41,14],[`草地玩耍`,42,16,43,46],[`准备出门`,45,15,47,48]].map(([e,...t])=>({title:e,ids:t})),i=[[3,4],[25,26],[27,28],[29,30],[31,32],[33,34]],a=new Map(i.flatMap(([e,t])=>[[e,t],[t,e]])),o={learn:`点读`,listen:`找汉字`,opposite:`反义字`,build:`组词`},s=(e,t,n=`plain`,r=``)=>`<button type="button" data-han="`+e+`" class="han-`+n+`" `+r+`>`+t+`</button>`,c=e=>{let t=[...e];for(let e=t.length-1;e>0;e--){let n=Math.floor(Math.random()*(e+1));[t[e],t[n]]=[t[n],t[e]]}return t},l=`<rect width="120" height="120" rx="25" fill="#73c9f4"/>`,u=`<path d="M27 81C3 81 4 49 27 48C33 14 82 13 87 51C119 42 123 81 94 81Z" fill="#fffdf4"/><path d="M21 73Q65 81 104 71Q100 84 90 83H27Z" fill="#eaf4fc"/>`,d=`<path d="M29 88L18 42Q16 32 26 34L35 56L30 26Q31 15 41 19L47 50L46 17Q49 5 58 12L61 49L65 23Q71 12 77 23L75 66L91 51C101 42 109 56 99 67L80 95L77 108H36Z" fill="#ffd19e" stroke="#ae6440" stroke-width="3" stroke-linejoin="round"/>`,f=`<g transform="translate(58 44)">`+Array.from({length:6},(e,t)=>`<ellipse cy="-17" rx="16" ry="19" fill="#ec4245" transform="rotate(`+t*60+`)"/>`).join(``)+`<circle r="13" fill="#ffc63e"/></g>`,p={pocket:`<path d="M7 35L30 12L44 8Q60 31 76 8L90 12L113 35L97 53L90 46V110H30V46L23 53Z" fill="#5999df" stroke="#305287" stroke-width="3"/><path d="M49 47H83V78L66 87L49 78Z" fill="#ffd15c" stroke="#875823" stroke-width="3"/><path d="M49 54H83" stroke="#8b614c" stroke-width="2" stroke-dasharray="3 2"/>`,small:`<g transform="translate(22 18) scale(.68)">`+d+`</g>`,palm:`<g transform="translate(120 0) scale(-1 1)">`+d+`</g><circle cx="66" cy="76" r="12" fill="#f98662"/>`,left:d+`<path fill="#227867" d="M74 71H54V62L38 76L54 90V81H74Z"/>`,right:`<g transform="translate(120 0) scale(-1 1)">`+d+`<path fill="#227867" d="M74 71H54V62L38 76L54 90V81H74Z"/></g>`,grown:`<path d="M42 62V110M68 62V110M23 67L33 40H75L88 66" stroke="#355b89" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M33 37H77V77H33Z" fill="#df6354"/><circle cx="55" cy="22" r="16" fill="#ffc48b"/><path d="M38 20C35-3 78-4 71 21L55 13Z" fill="#714d3e"/><path d="M49 23v1m11-1v1m-9 5q4 3 8 0" fill="none" stroke="#583936" stroke-width="2.5" stroke-linecap="round"/>`,cup:`<path d="M20 14H100L87 108H33Z" stroke="#4392b9" stroke-width="5" fill="#d9f6ff"/><path d="M28 48Q43 41 58 48T92 48L84 105H36Z" fill="#54bcef"/><path d="M38 56L43 91" stroke="white" stroke-width="6" stroke-linecap="round"/>`,cloud:l+u,sky:l+`<g transform="translate(0 55) scale(.57)">`+u+`</g><circle cx="92" cy="24" r="13" fill="#fff6a2"/>`,heaven:l+`<g transform="translate(5 59) scale(.47)">`+u+`</g><path d="M24 28Q39 20 49 35Q63 21 78 28M64 55Q75 51 84 61Q94 50 106 55" stroke="#29567a" stroke-width="5" stroke-linecap="round" fill="none"/>`,red:`<path d="M58 103V57M58 94Q31 94 24 77Q49 75 58 94M58 90Q82 88 88 74Q68 73 58 90" stroke="#48a656" stroke-width="7" fill="#48a656" stroke-linecap="round"/>`+f,green:`<circle cx="60" cy="60" r="48" fill="#36b255"/>`,yellow:`<circle cx="60" cy="60" r="48" fill="#ffdb24"/>`,up:l+`<path d="M2 90L58 19L118 90V99Q117 119 94 119H26Q3 119 2 99Z" fill="#39875e"/><path d="M59 98V40M35 65L59 40L83 65" stroke="#fff5bb" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`,grass:`<path d="M3 73Q28 9 48 54Q108 8 117 84Q122 110 60 111Q-5 109 3 73Z" fill="#8bc95d"/><path d="M19 42L29 64L36 37M54 57L64 79L71 51M79 37L89 59L96 27" stroke="#338340" stroke-linecap="round" stroke-width="6" fill="none"/>`,kite:l+`<path d="M73 70Q64 90 34 88T15 109" stroke="#fff" stroke-width="3" fill="none"/><path d="M60 7L100 32L72 80L27 41Z" fill="#ffca43"/><path d="M60 7L65 37L27 41M65 37L100 32L72 80" fill="#f26556"/><path d="M39 81L52 94L51 78L38 95Z" fill="#de4935"/>`};for(let e of[!0,!1]){let t=e?44:99,n=e?59:87;p[e?`in`:`out`]=`<path d="M7 42L30 23H83L69 42V103H7Z" fill="#e7a454"/><path d="M69 42L83 23V84L69 103Z" fill="#ad6c35"/><path d="M17 39L33 29H74L66 39V93H17Z" fill="#895636"/><circle cx="`+t+`" cy="`+n+`" r="17" fill="#e75046"/><path d="M7 63H69V103H7Z" fill="#f3bf71" fill-opacity=".65"/>`}for(let e of[`open`,`close`,`entry`])p[e]=`<path fill="#87502f" d="M26 8H97V108H26Z"/><path fill="#ffdf93" d="M33 15H90V108H33Z"/>`+(e===`open`?`<path fill="#4e927a" d="M33 15L71 3V116L33 108Z"/><circle cx="60" cy="60" r="5" fill="#ffdc93"/>`:`<path d="M33 15H90V108H33Z" fill="#4e927a"/><rect x="40" y="23" width="43" height="32" fill="#75b795"/><circle cx="79" cy="65" r="5" fill="#ffdc93"/>`)+(e===`entry`?`<path d="M23 96H98L116 116H4Z" fill="#e0613f"/><path d="M33 106H88" stroke="white" stroke-width="4"/>`:``);function m(t){let n=p[t.picture];return`<span class="han-picture" aria-hidden="true">`+(e(t.id)||(n?`<svg viewBox="0 0 120 120">`+n+`</svg>`:t.picture))+`</span>`}const h={大:[`<svg width='29' height='29' viewBox='0 0 32 32'><circle cx='16' cy='5' r='4' fill='#ef9858'/><path d='M3 11H29M16 10V17L5 29M16 17L27 29' fill='none' stroke='#b63b2b' stroke-width='3' stroke-linecap='round'/></svg>`,`伸开双臂，分开脚，像个“大”`],口:[`👄`,`张开嘴巴，看看“口”围起来的样子`],山:[`<svg width='35' height='26' viewBox='0 0 36 28'><path d='M0 27L7 9L12 16L18 1L24 16L29 9L36 27Z' fill='#17866e'/></svg>`,`三个山峰，中间的最高`],木:[`🌳`,`一竖像树干，两边伸出枝丫`],火:[`🔥`,`看，火苗在往上跳`],雨:[`🌧️`,`数一数，“雨”里面有几个小雨点？`],门:[`🚪`,`看看“门”字两边的门框`],月:[`🌙`,`用手比一比月亮弯弯的边`],水:[`💧`,`中间一条小河，旁边溅起水花`]};export function mountHanzi(e,t){let l=Number(t.age)||3,u=t.progress||{},d=e=>Number.isInteger(e)&&!!n(e),f=e=>new Set(Array.isArray(e)?e.filter(d):[]),p=f(u.seen),_=f(u.found),v=l<4?0:l===4?2:l===5?5:9,y=d(u.current)?u.current:r[v].ids[0],b=r.findIndex(e=>e.ids.includes(y)),x=l<3?`parent`:`learn`,S,C,w,T,E,D=!1,O=!1,k=0,A=e.getRootNode().host,j=document.createElement(`style`),M=document.createElement(`div`);j.textContent=g,M.className=`han-pack`,e.replaceChildren(j,M);let N=e=>M.querySelector(e),P=()=>t.saveProgress?.({current:y,seen:[...p],found:[..._]}),F=e=>t.pinyin?`<small>`+e+`</small>`:``,I=()=>n(w[T]),L=()=>n(a.get(I().id)),R=e=>`<span class="han-word">`+F(e.py)+`<b>`+e.char+`</b>`+e.word[1]+`</span>`,z=e=>`<span class="han-grid">`+e.char+`</span>`;function B(){k++,t.stopAudio(),delete M.dataset.reading}async function V(e){if(B(),O||t.muted)return;let r=k;M.dataset.reading=e;let i=!1;try{i=await t.playAudio(new URL(`./audio/han`+e+`.mp3`,import.meta.url).href)!==!1}catch{}O||r!==k||(delete M.dataset.reading,!i&&!t.muted&&N(`.han-tip`)&&(N(`.han-tip`).textContent=`看看图，一起读「`+n(e).word+`」`))}function H(){if(O)return;let e;e=x===`parent`?`<div class="han-read">`+z(n(6))+m(n(6))+`</div><p>给家长 · 看完放下屏幕</p><p>摊开手掌，轻轻说“手，手心”。在自己的手心画个小圈，再和孩子碰一碰小手。</p>`+s(`done`,`玩好啦`,`go`):x===`all`?`<div class="han-groups">`+r.map(({title:e,ids:t},r)=>s(`group`,m(n(t[0]))+`<span>`+e+`<small>`+t.map(e=>n(e).char).join(` `)+`</small></span>`,`group`,`data-index="`+r+`" aria-pressed="`+(b===r)+`"`)).join(``)+`</div>`:x===`done`?`<div class="han-read han-task"><span class="han-picture" aria-hidden="true">🌻</span>玩好啦！</div><div class="han-row">`+(l<3?s(`back`,`返回目录`,`go`):s(`learn`,`再练一练`)+s(`next`,`下一组 ›`,`go`))+`</div>`:`<div class="han-tabs">`+Object.keys(o).filter(e=>(e!==`opposite`||l>=5)&&(e!==`build`||l>=6)).map(e=>s(e,o[e],`tab`,`aria-pressed="`+(x===e)+`"`)).join(``)+`</div>`+(x===`learn`?function(){let e=n(y),i=`<span class="han-first">`+F(e.py.split(` `)[0])+z(e)+`</span><span class="han-second">`+m(e)+R(e)+`</span>`;return(t.muted?`<div class="han-read">`+i+`</div>`:s(`say`,i+`<span class="han-speak"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 9h4l6-5v16l-6-5H3zM17 8q4 4 0 8M20 5q6 7 0 14"/></svg>点读</span>`,`read`,`aria-label="听 `+e.char+`，`+e.word+`"`))+`<div class="han-tip" role="status">`+function(e){let t=h[e.char];return t?`<span aria-hidden="true">`+t[0]+`</span> `+t[1]:e.tip}(e)+`</div><div class="han-tiles">`+r[b].ids.map(e=>s(`pick`,n(e).char+(p.has(e)?`<i aria-hidden="true">✓</i>`:``),`chip`,`data-id="`+e+`" aria-pressed="`+(y===e)+`"`)).join(``)+`</div><div class="han-row">`+s(`prev`,`‹`,`arrow`,`aria-label="上一组"`)+`<div>`+r[b].title+`<small>第 `+(b+1)+` / `+r.length+` 组</small></div>`+s(`next`,`›`,`arrow`,`aria-label="下一组"`)+`</div>`}():function(){let e=I(),r=x===`opposite`?L():e,i=x===`opposite`?`哪个字和「`+r.char+`」意思相反？`:x===`build`?`选一个字，组成图里的词`:t.muted?`哪个字排在前面？`:`听一听，找出第一个字`;C&&(i=`再试一次，`+i),S&&(i=x===`opposite`?`✓ `+r.char+` 和 `+e.char+` 是一对反义字`:`✓ `+e.tip);let a=t.muted?``:s(`again`,`<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 9h4l6-5v16l-6-5H3zM17 8q4 4 0 8M20 5q6 7 0 14"/></svg>重听`,`again`),o=T===w.length-1?s(`done`,`完成啦`,`go`):s(`advance`,`下一题 ›`,`go`);return`<div class="han-progress">第 `+(T+1)+` / `+w.length+` 题</div><div class="han-read han-task">`+function(){let e=I();return S?m(e)+R(e):x===`opposite`?z(L())+m(L()):x===`build`?m(e)+`<span class="han-gap">`+e.char+` <b>？</b></span>`:m(e)+(t.muted||C?`<span class="han-gap">`+(C?R(e):`<b>？</b>`+e.word[1])+`</span>`:``)}()+a+`</div><div class="han-tip" role="status">`+i+`</div>`+(S?o:`<div class="han-tiles" style="--n:`+E.length+`">`+E.map(e=>s(`answer`,x===`build`?n(e).word[1]:n(e).char,`answer`+(e===C?` han-wrong`:``),`data-id="`+e+`"`)).join(``)+`</div>`)}()),M.dataset.mode=x,M.innerHTML=function(){let e=x===`listen`||x===`opposite`||x===`build`||x===`done`?`找对 `+_.size:`看过 `+p.size;return`<div class="han-head">`+s(`back`,`‹ 目录`,`back`,`aria-label="返回目录"`)+`<div>汉字朋友`+(l<3?``:`<small>`+e+` / 48</small>`)+`</div>`+(l<3?`<span></span>`:s(x===`all`?`learn`:`all`,x===`all`?`点读`:`换组`,`all`))+`</div>`}()+e}function U(e){x=`learn`,y=e,b=r.findIndex(t=>t.ids.includes(e)),p.add(e),P(),H(),V(e)}function W(){S=!1,C=0;let e=I(),t=x===`opposite`?[...a.keys()].filter(e=>e!==L().id):r[b].ids,i=new Set([e.word[1]]),o=c(t).filter(t=>{if(t===e.id)return!1;if(x!==`build`)return!0;let r=n(t).word[1];return!i.has(r)&&(i.add(r),!0)}),s=l===3?2:l<6?3:4;E=c([e.id,...o.slice(0,s-1)]),H(),V(x===`opposite`?L().id:e.id)}function G(e){T=0,x=e,w=e===`opposite`?c(i).slice(0,4).map(([e,t])=>Math.random()>.5?e:t):c(r[b].ids),W()}function K(e){let n=e.target.closest(`button[data-han]`);if(O||!n||!M.contains(n))return;let i=n.dataset.han,a=Number(n.dataset.id);switch(i){case`back`:q(),t.back();return;case`all`:B(),x=`all`,H();break;case`group`:U(r[Number(n.dataset.index)].ids[0]);break;case`prev`:case`next`:{let e=(b+r.length+(i===`next`?1:-1))%r.length;U(r[e].ids[0]);break}case`pick`:U(a);break;case`say`:V(y);break;case`learn`:U(y);break;case`listen`:case`opposite`:case`build`:G(i);break;case`again`:V(!S&&x===`opposite`?L().id:I().id);break;case`answer`:{if(S)return;let e=I();if(a!==e.id){C=a,H(),V(x===`opposite`?L().id:e.id);break}S=!0,_.add(a),p.add(a),x!==`opposite`&&(y=a),P(),H(),V(a);break}case`advance`:T++,W();break;case`done`:B(),x=`done`,H(),D||(D=!0,t.complete())}e.detail===0&&!n.isConnected&&!O&&(a&&N(`[data-id="`+a+`"]`)||N(`.han-speak,.han-group,.han-go,.han-answer,.han-chip`)?.closest(`button`)||N(`.han-back`))?.focus({preventScroll:!0})}function q(){O||(O=!0,J.disconnect(),B(),M.removeEventListener(`click`,K),j.remove(),M.remove())}let J=new MutationObserver(()=>{O||(B(),H())});return A&&J.observe(A,{attributes:!0,attributeFilter:[`data-muted`]}),M.addEventListener(`click`,K),l<3?H():U(y),q}const g=`
+.han-pack{
+ --ink:var(--kids-ink,#273652);--red:#a83723;--paper:#fffdf4;--lift:0 4px #69573523,0 10px 16px #6b5d2f09;
+ color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;
+ width:min(100%,820px);gap:clamp(11px,1.9svh,23px);margin:auto;
+ font:700 clamp(17px,2.3vw,23px)/1.36 'PingFang SC','Microsoft YaHei',sans-serif;
+}
+.han-pack button{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;font:inherit;min-width:64px;min-height:64px;
+ background:var(--paper);color:inherit;padding:6px 12px;border:0;border-radius:21px;
+ box-shadow:var(--lift);cursor:pointer;touch-action:manipulation;transition:transform .14s;
+}
+.han-pack button:active{transform:scale(.96)}
+.han-pack button:focus-visible{outline:4px solid var(--kids-focus,#3547b3);outline-offset:3px}
+.han-pack .han-head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:100%;font-size:1.15em}
+.han-pack .han-head button{padding-inline:8px;font-size:.84em}
+.han-pack .han-back{justify-self:start}
+.han-pack .han-all{justify-self:end;background:#ffe192;color:#763f13}
+.han-pack small{display:block;font-size:.78em;color:#436175;font-weight:600}
+.han-pack .han-tabs,.han-pack .han-row{display:flex;align-items:center;justify-content:center;gap:clamp(7px,1.5vw,18px);width:100%}
+.han-pack .han-row{gap:clamp(12px,5vw,40px)}
+.han-pack .han-tab{flex:1;max-width:158px;padding-inline:3px}
+.han-pack .han-tab[aria-pressed=true]{background:var(--red);color:white;box-shadow:0 4px #762412}
+.han-pack .han-read{
+ display:flex;align-items:center;justify-content:center;position:relative;
+ gap:clamp(8px,3vw,30px);padding:clamp(14px,2.8svh,32px) clamp(6px,2vw,18px);
+ background:
+ radial-gradient(ellipse 44% 23% at 98% 105%,#badfa2 98%,transparent 100%),
+ radial-gradient(ellipse 50% 21% at 73% 109%,#d4eab6 98%,transparent 100%),
+ radial-gradient(circle 5px at 7% 7%,#ffce6e 97%,transparent 100%),
+ radial-gradient(circle 3px at 10% 11%,#e38a39 97%,transparent 100%),
+ linear-gradient(117deg,#ffebd2 5%,#fff7df 51%,#d8eff7 100%);
+ border:3px solid #fff;border-radius:31px;box-shadow:var(--lift);width:100%;
+}
+.han-pack .han-first,.han-pack .han-second{display:grid;justify-items:center;align-items:center;gap:8px;flex:1;min-width:0}
+.han-pack .han-first small{font-size:1.22em;color:var(--red)}
+.han-pack .han-grid{
+ display:grid;place-items:center;
+ --square:clamp(114px,min(38vw,23svh),242px);
+ width:var(--square);height:var(--square);font:500 calc(var(--square) * .77)/1 "Kaiti SC",STKaiti,KaiTi,"PingFang SC",serif;
+ color:#a73020;background:
+ repeating-linear-gradient(to right,#ebad9e 0 5px,transparent 5px 9px) center/100% 1px no-repeat,
+ repeating-linear-gradient(to bottom,#ebad9e 0 5px,transparent 5px 9px) center/1px 100% no-repeat,#fffcf4;
+ border:2px solid #d58a72;border-radius:12px;outline:1px solid #d58a72;outline-offset:3px;
+}
+.han-pack .han-picture{
+ display:grid;place-items:center;
+ font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+ font-size:clamp(72px,min(24vw,16svh),160px);line-height:1.05;
+ filter:drop-shadow(0 4px 1px #67431b18);
+}
+.han-pack .han-picture svg{display:block;width:1.06em;height:1.06em}
+.han-pack .han-word,.han-pack .han-gap{font-size:clamp(28px,7.3vw,48px);letter-spacing:.04em;line-height:1.16}
+.han-pack .han-word b,.han-pack .han-gap b{color:var(--red)}
+.han-pack .han-word small{letter-spacing:normal;font:600 clamp(16px,4vw,23px)/1.5 Arial,sans-serif}
+.han-pack .han-speak{
+ display:inline-flex;align-items:center;gap:5px;background:#fff;color:var(--red);font-size:.86em;
+ position:absolute;bottom:9px;left:25%;transform:translateX(-50%);padding:5px 13px;border-radius:24px;
+}
+.han-pack button.han-read{padding-bottom:48px}
+.han-pack[data-reading] .han-speak{background:var(--red);color:white}
+.han-pack[data-reading] .han-picture{animation:han-bounce .48s ease-out both}
+.han-pack .han-tip{font-size:1.04em;line-height:1.4;text-wrap:balance}
+.han-pack .han-tiles{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));width:min(100%,675px);gap:clamp(7px,1.8vw,17px)}
+.han-pack .han-chip,.han-pack .han-answer{
+ position:relative;font:600 clamp(32px,9vw,58px)/1.25 "Kaiti SC",STKaiti,KaiTi,"PingFang SC",serif;
+ padding:8px 2px;color:#763922;
+}
+.han-pack .han-chip[aria-pressed=true]{background:#ffe69d;box-shadow:inset 0 0 0 3px #cf6625,0 4px #eec165}
+.han-pack .han-chip i{font:900 16px/1 sans-serif;position:absolute;top:3px;right:6px;color:#087465}
+.han-pack .han-arrow{font-size:36px;line-height:1}
+.han-pack .han-task{flex-wrap:wrap;min-height:clamp(168px,28svh,300px)}
+.han-pack .han-task .han-grid{--square:clamp(90px,min(29vw,18svh),196px)}
+.han-pack .han-again{flex-direction:column;padding:5px;gap:3px;font-size:.9em}
+.han-pack .han-answer{font-size:clamp(44px,12vw,80px)}
+.han-pack .han-wrong{outline:3px dashed #be6423;outline-offset:-3px;background:#fff1de;animation:han-wiggle .4s}
+.han-pack .han-go{background:var(--kids-action,#ffd05c);border:2px solid var(--ink);padding-inline:24px;box-shadow:0 3px var(--ink)}
+.han-pack .han-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,1.4vw,16px);width:100%}
+.han-pack .han-group{padding:8px 4px;gap:5px;text-align:left;font-size:clamp(14px,3.8vw,21px);min-height:clamp(64px,10svh,110px)}
+.han-pack .han-group .han-picture{font-size:clamp(30px,9vw,54px)}
+.han-pack .han-group[aria-pressed=true]{background:#fff2ce;box-shadow:inset 0 0 0 3px #d26829,0 4px #f0c470}
+.han-pack .han-group small{font-size:.88em;margin-top:3px}
+.han-pack p{max-width:26em;line-height:1.7;margin:0}
+@media(min-width:680px){.han-pack .han-groups{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:390px){.han-pack .han-group .han-picture{font-size:28px}.han-pack .han-tab{font-size:16px}}
+@media(max-height:830px){
+ .han-pack{gap:10px}
+ .han-pack .han-read{padding-top:13px}
+ .han-pack button.han-read{padding-bottom:42px}
+ .han-pack .han-grid{--square:min(37vw,21svh)}
+ .han-pack .han-speak{padding-block:3px;bottom:6px}
+ .han-pack .han-group{min-height:clamp(64px,9svh,96px)}
+}
+@media(max-height:720px){.han-pack{gap:8px}.han-pack .han-picture{font-size:min(20vw,13svh)}.han-pack .han-group .han-picture{font-size:27px}}
+@media(hover:hover){.han-pack button:hover{filter:brightness(.97)}}
+@keyframes han-bounce{40%{transform:translateY(-5%) rotate(3deg)}}
+@keyframes han-wiggle{30%{transform:rotate(-3deg)}65%{transform:rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.han-pack *{animation:none!important;transition:none!important}}
+`;

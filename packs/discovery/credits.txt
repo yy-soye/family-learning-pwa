@@ -3,10 +3,13 @@
 apple.svg 苹果、pear.svg 梨、rabbit.svg 兔子、panda.svg 熊猫、bamboo.svg 竹子、hug.svg 抱竹子的熊猫（复用本包熊猫与竹子造型）
 bus.svg 校车、dig.svg 挖掘机、fire.svg 消防车、water.svg 水滴、soil.svg 泥土与嫩芽、school.svg 学校
 wood.svg 松木块、rock.svg 花岗岩。剪影与局部图由这些原图实时生成。
-所有音频均为本项目原创词句，使用 MyShell.ai MeloTTS 中文及英文模型在本机合成并调整响度，部分数词调速，可随项目发布，请一并保留 MeloTTS.txt 的 MIT 声明。无系统语音导出。
-模型 https://huggingface.co/myshell-ai/MeloTTS-Chinese
-转换版 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2
-央视节目名仅作为家长检索提示，相关权利归原权利人。无节目资源、跳转或合作关系。
+art/orchard.webp 果树来自本项目用 OpenAI 图像生成工具创作的原创绘本插画，basket.svg 竹篮由本项目绘制。
+所有音频均为本项目原创词句。口语采用 Hexgrad Kokoro-82M-v1.1-zh（Apache-2.0）在本机合成，普通话 zf_002，美式英语 af_maple。按词句校对音素，单独制作短词和数词，调节响度，导出为 24 kHz 单声道 MP3。只分发生成的语音，不含模型、系统语音或第三方录音。
+https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2
+https://www.apache.org/licenses/LICENSE-2.0
+随附 MeloTTS.txt 是初版语音工具的历史许可声明。
+央视节目名用于家长选片，相关权利归原权利人。家长可从应用内详情页前往央视网，未打包央视视频、海报或商标，无合作或背书关系。
 音频清单（每行两项分别为中文与英文）
 audio/apple0.mp3 苹果 | audio/apple1.mp3 apple
 audio/pear0.mp3 梨 | audio/pear1.mp3 pear
@@ -51,3 +54,5 @@ audio/yes0.mp3 找到了！ | audio/yes1.mp3 You found it!
 audio/less0.mp3 多啦，点篮里的梨，放回去吧。 | audio/less1.mp3 Too many. Tap a pear in the basket to put it back.
 audio/more0.mp3 还差一点哦。 | audio/more1.mp3 Pick a little more.
 audio/done0.mp3 完成啦，击个掌吧！ | audio/done1.mp3 All done! High five!
+
+art 目录内活动封面为本项目使用 OpenAI 图像生成工具制作的原创绘本插画，切分、压缩后存入本地。

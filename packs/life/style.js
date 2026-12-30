@@ -19,7 +19,7 @@ export const styles=`
 .life-panel small{display:block;color:#396977;font-size:.8em;font-weight:600}
 .life-panel .life-scene{width:min(100%,52svh,460px);margin:auto;position:relative}
 .life-panel img{display:block;margin:auto;width:100%;height:auto;object-fit:contain;border-radius:0}
-.life-panel .life-hero{border:5px solid white;border-radius:30px;box-shadow:0 6px 0 #26485714}
+.life-panel .life-hero{aspect-ratio:5/3;object-fit:cover;border:5px solid white;border-radius:30px;box-shadow:0 6px 0 #26485714}
 .life-panel .life-overlay-face{width:min(100%,31svh,260px)}
 .life-panel .life-shelf{position:absolute;inset:auto 0 6%;display:flex;justify-content:center}
 .life-panel .life-shelf img{background:#fff;border-radius:50%;margin:0 2px;width:15%}

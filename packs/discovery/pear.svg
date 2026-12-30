@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" stroke-linecap="round" stroke-linejoin="round"><path d="M60 34Q59 18 50 10" fill="none" stroke="#784827" stroke-width="6"/><path d="M59 22Q60 3 87 6Q81 26 59 22" fill="#368c51" stroke="none" stroke-width="0"/><path d="M60 24C39 21 47 40 31 54C8 80 37 96 60 95C91 96 108 76 88 54C73 39 81 23 60 24" fill="#83ad32" stroke="none" stroke-width="0"/><path d="M60 24C39 21 47 40 31 54C5 86 66 104 82 73Q88 63 72 34Q69 23 60 24" fill="#c2de46" stroke="none" stroke-width="0"/><path d="M36 70Q35 64 42 58" fill="none" stroke="#fcf6ab" stroke-width="6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" stroke-linecap="round">
+  <defs>
+    <radialGradient id="flesh" cx=".34" cy=".38" r=".65">
+      <stop stop-color="#ffffba"/><stop offset=".43" stop-color="#ffec62"/>
+      <stop offset=".8" stop-color="#ffbf27"/><stop offset="1" stop-color="#e78d11"/>
+    </radialGradient>
+    <linearGradient id="leaf" x2=".6" y2="1">
+      <stop stop-color="#a3d223"/><stop offset="1" stop-color="#16812e"/>
+    </linearGradient>
+  </defs>
+  <path d="M59 30Q61 17 68 5" stroke="#72401d" stroke-width="5" fill="none"/>
+  <path fill="url(#leaf)" stroke="#287832" d="M63 17Q56 -1 29 4Q37 25 63 17Z"/>
+  <path d="M61 17L37 7" stroke="#c2db4e" stroke-width="1.4"/>
+  <path d="M60 21C44 21 44 39 36 46C7 72 27 97 60 96C94 97 113 72 84 46C76 39 77 21 60 21Z" fill="url(#flesh)" stroke="#bb6616" stroke-width="1.3"/>
+  <path fill="none" d="M34 68Q34 62 40 57" stroke="#fffde5" stroke-width="7"/>
+  <g fill="#d98821">
+    <circle cx="55" cy="45" r="1.1"/><circle cx="63" cy="35" r="1.2"/>
+    <circle cx="49" cy="73" r="1.1"/><circle cx="56" cy="78" r="1.2"/>
+    <circle cx="71" cy="72" r="1.3"/><circle cx="82" cy="64" r="1.1"/>
+    <circle cx="78" cy="57" r="1.4"/><circle cx="68" cy="51" r="1"/>
+  </g>
+  <path fill="#9e5518" d="M54 94Q61 92 66 94Q60 99 54 94"/>
+</svg>
